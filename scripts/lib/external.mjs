@@ -37,7 +37,17 @@ const number = value => {
   const n = Number(value); assert.ok(Number.isFinite(n), `Invalid value: ${value}`); return n
 }
 const item = (id, units, observations, extra = {}) => ({ id, units, observations, ...extra })
-const month = text => { const d = new Date(text); assert.ok(Number.isFinite(d.getTime()), `Invalid date: ${text}`); return d.toISOString().slice(0, 7) }
+// US-style M/D/YYYY dates (NY Fed exports since December 2026) are parsed
+// explicitly so the result never depends on the runner's local time zone.
+function usDate(text) {
+  const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(text)
+  if (!m) return null
+  const [y, mo, d] = [Number(m[3]), Number(m[1]), Number(m[2])]
+  const date = new Date(Date.UTC(y, mo - 1, d))
+  assert.ok(date.getUTCFullYear() === y && date.getUTCMonth() === mo - 1 && date.getUTCDate() === d, `Invalid date: ${text}`)
+  return date
+}
+const month = text => { const us = usDate(String(text).trim()); if (us) return us.toISOString().slice(0, 7); const d = new Date(text); assert.ok(Number.isFinite(d.getTime()), `Invalid date: ${text}`); return d.toISOString().slice(0, 7) }
 
 function gscpiVintage(text) {
   // The NY Fed CSV also exports release headers as Excel 1900-system serials.
@@ -48,6 +58,12 @@ function gscpiVintage(text) {
     const date = new Date(Date.UTC(1899, 11, 30) + serial * 86400000)
     assert.equal(date.getUTCDate(), 1, `Expected GSCPI release month start: ${text}`)
     return date.toISOString().slice(0, 7)
+  }
+  // Since December 2026 the CSV headers use US M/D/YYYY dates (e.g. 12/1/2026).
+  const us = usDate(text)
+  if (us) {
+    assert.equal(us.getUTCDate(), 1, `Expected GSCPI release month start: ${text}`)
+    return us.toISOString().slice(0, 7)
   }
   assert.match(text, /^[A-Z][a-z]{2}-\d{2}$/, 'Invalid GSCPI release month')
   return month(`01-${text}`)
