@@ -6,7 +6,7 @@ import {join,resolve} from 'node:path'
 import {execFileSync} from 'node:child_process'
 import {parseCofer,readCoferCsv,validateCofer,compareCofer} from './lib/international-cofer.mjs'
 import {parseTic,validateTic,compareTic} from './lib/international-tic.mjs'
-import {parseBisCsv,validateBisSnapshot,reviewBisRevisions} from './lib/international-bis.mjs'
+import {bisSeries,parseBisCsv,validateBisSnapshot,reviewBisRevisions} from './lib/international-bis.mjs'
 import {internationalFiles,internationalSummary,prepareInternational,compareInternational} from './lib/international.mjs'
 import {internationalFixtures,internationalFixtureCheckedAt} from './lib/international-fixtures.mjs'
 import {seriesMetadata} from '../src/data/seriesContract.js'
@@ -50,6 +50,17 @@ const parsedBis=parseBisCsv(bis,'BIS_USD_TOTAL');assert.equal(parsedBis.observat
 for(const [a,b] of [['Q,USD,3P,N,A,I,B,USD','Q,EUR,3P,N,A,I,B,USD'],['Q,USD,3P,N,A,I,B,USD','Q,USD,US,N,A,I,B,USD'],['Q,USD,3P,N,A,I,B,USD','Q,USD,3P,A,A,I,B,USD'],[',6,0,',',3,0,'],['2000-Q1','2000-Q5']])assert.throws(()=>parseBisCsv(bis.replace(a,b),'BIS_USD_TOTAL'))
 const bisRows=bis.trim().split('\n');assert.throws(()=>parseBisCsv([...bisRows,bisRows[1]].join('\n'),'BIS_USD_TOTAL'),/duplicate|unordered/)
 assert.throws(()=>parseBisCsv([bisRows[0],...bisRows.slice(2)].join('\n'),'BIS_USD_TOTAL'),/coverage|history start/)
+// The live December 2026 feed prepended all four 1999 quarters to each component.
+for (const spec of bisSeries) {
+  const csv = await compressed(spec.file)
+  const [header, first, ...rest] = csv.trimEnd().split('\n')
+  const prefix = [1, 2, 3, 4].map(q => first.replace('2000-Q1', `1999-Q${q}`))
+  const extended = [header, ...prefix, first, ...rest].join('\n')
+  const expected = parseBisCsv(csv, spec.id)
+  assert.deepEqual(parseBisCsv(extended, spec.id), expected)
+  assert.throws(() => parseBisCsv(extended, spec.id, { minimumObservations: expected.observations.length + 1 }), /coverage shrank/)
+  assert.throws(() => parseBisCsv(extended.replace('1999-Q3', '1999-Q2'), spec.id), /duplicate, unordered or missing/)
+}
 const badComponents=structuredClone(bundles.bis);badComponents.series[1].observations[1].value+=1;assert.throws(()=>validateBisSnapshot(badComponents),/component mismatch/)
 const revision=structuredClone(bundles.bis);revision.series[0].observations[0].value*=1.06;assert.equal(reviewBisRevisions(bundles.bis,revision).requiresReview,true)
 assert.ok(compareInternational(bundles,bundles).every(c=>c.total===0))
