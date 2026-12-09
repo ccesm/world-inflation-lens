@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T14:18:28.973Z",
+  "updatedAt": "2026-12-09T14:38:32.238Z",
   "application": {
     "version": "1.4.1",
-    "codeCommit": "3e084b4159eb62ae8886673ec45b639100fd44ff",
-    "snapshotCommit": "3e084b4159eb62ae8886673ec45b639100fd44ff"
+    "codeCommit": "49c184e826026045f546905e737893f31e45ce87",
+    "snapshotCommit": "49c184e826026045f546905e737893f31e45ce87"
   },
   "lastAttempt": {
-    "runId": "48322029687",
+    "runId": "48325809304",
     "attempt": "1",
-    "startedAt": "2026-12-09T14:17:24Z",
-    "completedAt": "2026-12-09T14:18:28.973Z",
-    "refreshResult": "FAILED",
-    "buildResult": "failure",
-    "deploymentResult": "skipped",
-    "notificationResult": "ACCEPTED_BY_GMAIL",
-    "codeCommit": "3e084b4159eb62ae8886673ec45b639100fd44ff",
-    "snapshotCommit": null,
+    "startedAt": "2026-12-09T14:36:01Z",
+    "completedAt": "2026-12-09T14:38:32.238Z",
+    "refreshResult": "NOT_REQUESTED",
+    "buildResult": "success",
+    "deploymentResult": "success",
+    "notificationResult": "NOT_REQUESTED",
+    "codeCommit": "49c184e826026045f546905e737893f31e45ce87",
+    "snapshotCommit": "49c184e826026045f546905e737893f31e45ce87",
     "version": "1.4.1"
   },
   "data": {
@@ -29,21 +29,21 @@
     "result": "FAILED"
   },
   "deployment": {
-    "lastSuccessfulAt": "2026-12-09T14:14:31Z",
-    "codeCommit": "3e084b4159eb62ae8886673ec45b639100fd44ff",
-    "snapshotCommit": "3e084b4159eb62ae8886673ec45b639100fd44ff",
+    "lastSuccessfulAt": "2026-12-09T14:37:48Z",
+    "codeCommit": "49c184e826026045f546905e737893f31e45ce87",
+    "snapshotCommit": "49c184e826026045f546905e737893f31e45ce87",
     "version": "1.4.1",
-    "result": "skipped"
+    "result": "success"
   },
   "notification": {
-    "result": "ACCEPTED_BY_GMAIL",
-    "updatedAt": "2026-12-09T14:18:28.973Z"
+    "result": "NOT_REQUESTED",
+    "updatedAt": "2026-12-09T14:38:32.238Z"
   },
   "freshness": {
-    "asOf": "2026-12-09T14:15:19.069Z",
+    "asOf": "2026-12-09T14:38:32.238Z",
     "counts": {
-      "REFRESH_FAILED": 59,
-      "SOURCE_UPDATED_NOT_YET_CAPTURED": 5,
+      "REFRESH_FAILED": 47,
+      "SOURCE_UPDATED_NOT_YET_CAPTURED": 17,
       "MANUAL_REVIEWED": 8,
       "FIXED_VINTAGE": 3
     }
