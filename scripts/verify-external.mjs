@@ -26,7 +26,13 @@ assert.deepEqual(serialSupply.series[0].observations, [
   { date: '2026-09', value: 0.6 }, { date: '2026-10', value: 1.26191118130865 }, { date: '2026-11', value: null },
 ])
 assert.deepEqual(parseGscpi('Date,Oct-26,46327\n30-Sep-2026,0.5,0.6'), parseGscpi('Date,46296,Nov-26\n30-Sep-2026,0.5,0.6'))
-for (const invalid of ['60', '46328', '2958466', '46327.5', '-1', '', 'not-a-date']) {
+// December 2026 official CSV switched release headers to US M/D/YYYY dates.
+const usSupply = parseGscpi('Date,11/1/2026,12/1/2026\n10/31/2026,1.2,1.26\n11/30/2026,#N/A,0.9')
+assert.equal(usSupply.vintage, '2026-12')
+assert.equal(usSupply.sourceVintageComparison.from, '2026-11')
+assert.deepEqual(usSupply.series[0].observations, [{ date: '2026-10', value: 1.26 }, { date: '2026-11', value: 0.9 }])
+assert.deepEqual(parseGscpi('Date,Nov-26,12/1/2026\n30-Sep-2026,0.5,0.6'), parseGscpi('Date,46327,Dec-26\n30-Sep-2026,0.5,0.6'))
+for (const invalid of ['60', '46328', '2958466', '46327.5', '-1', '', 'not-a-date', '12/2/2026', '13/1/2026', '2/30/2026', '12/1/26']) {
   assert.throws(() => parseGscpi(`Date,46296,${invalid}\n30-Sep-2026,0.5,0.6`))
 }
 assert.ok(gscpi.series[0].observations.some(p=>p.value<0));assert.ok(gscpi.series[0].observations.some(p=>p.value>0))
