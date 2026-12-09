@@ -4,6 +4,8 @@ import { readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
 const headers = ['FREQ', 'CURR_DENOM', 'BORROWERS_CTY', 'BORROWERS_SECTOR', 'LENDERS_SECTOR', 'L_POS_TYPE', 'L_INSTR', 'UNIT_MEASURE', 'TITLE', 'UNIT_MULT', 'DECIMALS', 'COLLECTION', 'AVAILABILITY', 'TIME_PERIOD', 'OBS_VALUE', 'OBS_STATUS', 'OBS_PRE_BREAK', 'OBS_CONF']
+// BIS may supply earlier history. Validate the full CSV and publish from this quarter onward.
+const firstPublishedPeriod = '2000-Q1'
 const base = 'https://stats.bis.org/api/v2/data/dataflow/BIS/WS_GLI/1.0/'
 const sourceBase = 'https://data.bis.org/topics/GLI/BIS%2CWS_GLI%2C1.0/'
 const geography = 'Non-bank borrowers resident outside the United States; residence, not nationality; BIS coverage and estimation conventions apply.'
@@ -44,8 +46,8 @@ export function parseBisCsvRows(input) {
 export function bisQuarter(period) {
   assert.match(period, /^\d{4}-Q[1-4]$/, 'BIS invalid quarter')
   const year = Number(period.slice(0, 4)); const quarter = Number(period.at(-1))
-  assert.ok(year >= 2000 && year <= 2200, 'BIS quarter outside supported coverage')
-  return { ordinal: year * 4 + quarter - 1, date: `${year}-${String((quarter - 1) * 3 + 1).padStart(2, '0')}` }
+  assert.ok(year > 0 && year <= 2200, 'BIS quarter outside supported coverage')
+  return { ordinal: year * 4 + quarter - 1, date: `${period.slice(0, 4)}-${String((quarter - 1) * 3 + 1).padStart(2, '0')}` }
 }
 
 function numeric(value, label) {
@@ -56,7 +58,6 @@ function numeric(value, label) {
 export function parseBisCsv(text, id, { minimumObservations = 100 } = {}) {
   const spec = bisSeries.find(series => series.id === id); assert.ok(spec, `Unknown BIS series ${id}`)
   const rows = parseBisCsvRows(text)
-  assert.ok(rows.length >= minimumObservations, `BIS ${id}: historical coverage shrank`)
   let previous = null
   const observations = rows.map(row => {
     assert.equal(headers.slice(0, 8).map(key => row[key]).join('.'), spec.sourceKey, `BIS ${id}: series identity changed`)
@@ -74,8 +75,9 @@ export function parseBisCsv(text, id, { minimumObservations = 100 } = {}) {
     assert.equal(missing, ['M', 'L'].includes(row.OBS_STATUS), `BIS ${id}: value/status mismatch`)
     return { date: quarter.date, sourcePeriod: row.TIME_PERIOD, value: missing ? null : numeric(row.OBS_VALUE, row.TIME_PERIOD), sourceFlag: row.OBS_STATUS,
       ...(row.OBS_PRE_BREAK ? { sourcePreBreak: numeric(row.OBS_PRE_BREAK, 'pre-break value') } : {}) }
-  })
-  assert.equal(observations[0]?.sourcePeriod, '2000-Q1', `BIS ${id}: history start changed`)
+  }).filter(row => row.sourcePeriod >= firstPublishedPeriod)
+  assert.ok(observations.length >= minimumObservations, `BIS ${id}: historical coverage shrank`)
+  assert.equal(observations[0]?.sourcePeriod, firstPublishedPeriod, `BIS ${id}: history start changed`)
   assert.ok(observations.some(observation => observation.value !== null), `BIS ${id}: no available observations`)
   return { id: spec.id, name: spec.name, sourceKey: spec.sourceKey, sourceUrl: spec.sourceUrl, downloadUrl: spec.downloadUrl, units: 'USD millions', unitMultiplier: 6,
     frequency: 'quarterly', currencyDenomination: 'USD', borrowerSector: 'Non-banks, total', definition: spec.definition, denominator: 'none; credit level', geography,
@@ -97,7 +99,7 @@ export function validateBisSnapshot(snapshot, { minimumObservations = 100 } = {}
     const spec = bisSeries.find(item => item.id === series.id)
     for (const [key, value] of Object.entries({ sourceKey: spec.sourceKey, units: 'USD millions', unitMultiplier: 6, frequency: 'quarterly', currencyDenomination: 'USD', borrowerSector: 'Non-banks, total', denominator: 'none; credit level', geography })) assert.equal(series[key], value, `BIS ${series.id}: ${key} changed`)
     assert.ok(series.observations.length >= minimumObservations, 'BIS insufficient historical coverage')
-    assert.equal(series.observations[0]?.sourcePeriod, '2000-Q1', 'BIS start coverage changed')
+    assert.equal(series.observations[0]?.sourcePeriod, firstPublishedPeriod, 'BIS start coverage changed')
     assert.deepEqual(series.observations.map(row => row.sourcePeriod), total.observations.map(row => row.sourcePeriod), 'BIS components have different quarters')
     let previous = null
     for (const row of series.observations) {
