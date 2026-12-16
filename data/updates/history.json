@@ -1,7 +1,1267 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheck": "2026-12-15T20:51:27.195Z",
+  "lastSuccessfulCheck": "2026-12-16T12:51:23.590Z",
   "runs": [
+    {
+      "checkedAt": "2026-12-16T12:51:23.590Z",
+      "checkStartedAt": "2026-12-16T12:51:23.590Z",
+      "checkCompletedAt": "2026-12-16T12:52:18.584Z",
+      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/49800749163",
+      "changes": [
+        {
+          "id": "CPIAUCNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIUFDNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIENGNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "MCOILWTICO",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FEDFUNDS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CUUR0000SAH1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CEU0500000003",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "M2SL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "PCEPILFE",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "T5YIFR",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-15",
+              "kind": "added",
+              "before": null,
+              "after": 2.11
+            }
+          ]
+        },
+        {
+          "id": "DGS10",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-14",
+              "kind": "added",
+              "before": null,
+              "after": 4.86
+            }
+          ]
+        },
+        {
+          "id": "DFII10",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-14",
+              "kind": "added",
+              "before": null,
+              "after": 2.78
+            }
+          ]
+        },
+        {
+          "id": "DTWEXBGS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "WALCL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYPUGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFSGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYOINT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FP.CPI.TOTL.ZG",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "GPR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GSCPI",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_FOOD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_MEAT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_DAIRY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_CEREALS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_OILS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_SUGAR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "OPHNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "ULCNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COMPNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "PNFIC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "A679RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "B985RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "B935RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "IPN22112CS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CUUR0000SEHF01",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GDPC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CE16OV",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "IPG3344S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "MHHNGSP",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_DATACENTER",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_NONRES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_ELECTRONIC",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "DPSACBM027SBOG",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_USD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_EUR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CNY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_JPY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_GBP",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_AUD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CAD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CHF",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_OTHER",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_IMPUTED",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_TOTAL",
+          "added": 1,
+          "filled": 0,
+          "revised": 19,
+          "withdrawn": 0,
+          "total": 20,
+          "examples": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 8619302,
+              "after": 8620963
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 8617760,
+              "after": 8617924
+            },
+            {
+              "date": "2025-02",
+              "kind": "revised",
+              "before": 8899312,
+              "after": 8899477
+            },
+            {
+              "date": "2025-03",
+              "kind": "revised",
+              "before": 9051957,
+              "after": 9052139
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 8998688,
+              "after": 8998772
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 9021695,
+              "after": 9021781
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 9094545,
+              "after": 9094618
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 9110282,
+              "after": 9110329
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 9249069,
+              "after": 9249130
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 9238161,
+              "after": 9238226
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 9231275,
+              "after": 9231364
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 9350398,
+              "after": 9350486
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 9289112,
+              "after": 9325952
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 9487273,
+              "after": 9522640
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 9352409,
+              "after": 9392644
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 9350147,
+              "after": 9392007
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 9368504,
+              "after": 9413820
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 9298454,
+              "after": 9346194
+            },
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 9248357,
+              "after": 9248378
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 9326013
+            }
+          ],
+          "changes": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 8619302,
+              "after": 8620963
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 8617760,
+              "after": 8617924
+            },
+            {
+              "date": "2025-02",
+              "kind": "revised",
+              "before": 8899312,
+              "after": 8899477
+            },
+            {
+              "date": "2025-03",
+              "kind": "revised",
+              "before": 9051957,
+              "after": 9052139
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 8998688,
+              "after": 8998772
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 9021695,
+              "after": 9021781
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 9094545,
+              "after": 9094618
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 9110282,
+              "after": 9110329
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 9249069,
+              "after": 9249130
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 9238161,
+              "after": 9238226
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 9231275,
+              "after": 9231364
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 9350398,
+              "after": 9350486
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 9289112,
+              "after": 9325952
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 9487273,
+              "after": 9522640
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 9352409,
+              "after": 9392644
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 9350147,
+              "after": 9392007
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 9368504,
+              "after": 9413820
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 9298454,
+              "after": 9346194
+            },
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 9248357,
+              "after": 9248378
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 9326013
+            }
+          ]
+        },
+        {
+          "id": "TIC_JAPAN",
+          "added": 1,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 2,
+          "examples": [
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 1116683,
+              "after": 1114647
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 1094000
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 1116683,
+              "after": 1114647
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 1094000
+            }
+          ]
+        },
+        {
+          "id": "TIC_CHINA",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 558694
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 558694
+            }
+          ]
+        },
+        {
+          "id": "TIC_UK",
+          "added": 1,
+          "filled": 0,
+          "revised": 18,
+          "withdrawn": 0,
+          "total": 19,
+          "examples": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 722780,
+              "after": 722938
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 740229,
+              "after": 740387
+            },
+            {
+              "date": "2025-02",
+              "kind": "revised",
+              "before": 750313,
+              "after": 750472
+            },
+            {
+              "date": "2025-03",
+              "kind": "revised",
+              "before": 779183,
+              "after": 779359
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 807590,
+              "after": 807668
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 809390,
+              "after": 809470
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 855756,
+              "after": 855823
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 895949,
+              "after": 895990
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 901293,
+              "after": 901351
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 862469,
+              "after": 862531
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 875430,
+              "after": 875518
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 879841,
+              "after": 879929
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 879755,
+              "after": 879966
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 897339,
+              "after": 897580
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 927135,
+              "after": 927459
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 937524,
+              "after": 937793
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 948594,
+              "after": 948978
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 939863,
+              "after": 940233
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 944946
+            }
+          ],
+          "changes": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 722780,
+              "after": 722938
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 740229,
+              "after": 740387
+            },
+            {
+              "date": "2025-02",
+              "kind": "revised",
+              "before": 750313,
+              "after": 750472
+            },
+            {
+              "date": "2025-03",
+              "kind": "revised",
+              "before": 779183,
+              "after": 779359
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 807590,
+              "after": 807668
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 809390,
+              "after": 809470
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 855756,
+              "after": 855823
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 895949,
+              "after": 895990
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 901293,
+              "after": 901351
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 862469,
+              "after": 862531
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 875430,
+              "after": 875518
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 879841,
+              "after": 879929
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 879755,
+              "after": 879966
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 897339,
+              "after": 897580
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 927135,
+              "after": 927459
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 937524,
+              "after": 937793
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 948594,
+              "after": 948978
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 939863,
+              "after": 940233
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 944946
+            }
+          ]
+        },
+        {
+          "id": "TIC_OFFICIAL",
+          "added": 1,
+          "filled": 0,
+          "revised": 7,
+          "withdrawn": 0,
+          "total": 8,
+          "examples": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 3792493,
+              "after": 3777591
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 3941779,
+              "after": 3942991
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 4009562,
+              "after": 4010953
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 3903046,
+              "after": 3904352
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 3904500,
+              "after": 3905571
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 3845901,
+              "after": 3846925
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 3778147,
+              "after": 3779524
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 3700721
+            }
+          ],
+          "changes": [
+            {
+              "date": "2024-12",
+              "kind": "revised",
+              "before": 3792493,
+              "after": 3777591
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 3941779,
+              "after": 3942991
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 4009562,
+              "after": 4010953
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 3903046,
+              "after": 3904352
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 3904500,
+              "after": 3905571
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 3845901,
+              "after": 3846925
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 3778147,
+              "after": 3779524
+            },
+            {
+              "date": "2026-10",
+              "kind": "added",
+              "before": null,
+              "after": 3700721
+            }
+          ]
+        },
+        {
+          "id": "BIS_USD_TOTAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_LOANS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_SECURITIES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        }
+      ]
+    },
     {
       "checkedAt": "2026-12-15T20:51:27.195Z",
       "checkStartedAt": "2026-12-15T20:51:27.195Z",
@@ -23993,664 +25253,7 @@
           "changes": []
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-13T08:42:09.264Z",
-      "checkStartedAt": "2026-11-13T08:42:09.264Z",
-      "checkCompletedAt": "2026-11-13T08:42:43.066Z",
-      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/43395242892",
-      "changes": [
-        {
-          "id": "CPIAUCNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIUFDNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIENGNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "MCOILWTICO",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FEDFUNDS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CUUR0000SAH1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CEU0500000003",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "M2SL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "PCEPILFE",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "T5YIFR",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-12",
-              "kind": "added",
-              "before": null,
-              "after": 2.17
-            }
-          ]
-        },
-        {
-          "id": "DGS10",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-10",
-              "kind": "added",
-              "before": null,
-              "after": 4.98
-            }
-          ]
-        },
-        {
-          "id": "DFII10",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-10",
-              "kind": "added",
-              "before": null,
-              "after": 2.78
-            }
-          ]
-        },
-        {
-          "id": "DTWEXBGS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "WALCL",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-11",
-              "kind": "added",
-              "before": null,
-              "after": 6758867
-            }
-          ]
-        },
-        {
-          "id": "FYPUGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFSGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYOINT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FP.CPI.TOTL.ZG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "GPR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GSCPI",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_FOOD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_MEAT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_DAIRY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_CEREALS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_OILS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_SUGAR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "OPHNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "ULCNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COMPNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "PNFIC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "A679RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B985RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B935RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPN22112CS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CUUR0000SEHF01",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GDPC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CE16OV",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPG3344S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "MHHNGSP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_DATACENTER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_NONRES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_ELECTRONIC",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "DPSACBM027SBOG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_USD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_EUR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CNY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_JPY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_GBP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_AUD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CAD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CHF",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_OTHER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_IMPUTED",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_JAPAN",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_CHINA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_UK",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_OFFICIAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_LOANS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_SECURITIES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        }
-      ]
     }
   ],
-  "lastSuccessfulCheckCompletedAt": "2026-12-15T20:52:04.502Z"
+  "lastSuccessfulCheckCompletedAt": "2026-12-16T12:52:18.584Z"
 }
