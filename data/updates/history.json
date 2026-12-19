@@ -1,7 +1,3169 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheck": "2026-12-18T07:07:26.208Z",
+  "lastSuccessfulCheck": "2026-12-19T06:27:03.862Z",
   "runs": [
+    {
+      "checkedAt": "2026-12-19T06:27:03.862Z",
+      "checkStartedAt": "2026-12-19T06:27:03.862Z",
+      "checkCompletedAt": "2026-12-19T06:27:49.874Z",
+      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/50454325662",
+      "changes": [
+        {
+          "id": "CPIAUCNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIUFDNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIENGNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "MCOILWTICO",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FEDFUNDS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CUUR0000SAH1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CEU0500000003",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "M2SL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "PCEPILFE",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "T5YIFR",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-18",
+              "kind": "added",
+              "before": null,
+              "after": 2.15
+            }
+          ]
+        },
+        {
+          "id": "DGS10",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-17",
+              "kind": "added",
+              "before": null,
+              "after": 4.99
+            }
+          ]
+        },
+        {
+          "id": "DFII10",
+          "added": 1,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-12-17",
+              "kind": "added",
+              "before": null,
+              "after": 2.86
+            }
+          ]
+        },
+        {
+          "id": "DTWEXBGS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "WALCL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYPUGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFSGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYOINT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FP.CPI.TOTL.ZG",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "GPR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GSCPI",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_FOOD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_MEAT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_DAIRY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_CEREALS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_OILS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_SUGAR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "OPHNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "ULCNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COMPNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "PNFIC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "A679RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "B985RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "B935RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "IPN22112CS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CUUR0000SEHF01",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GDPC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CE16OV",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "IPG3344S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "MHHNGSP",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_DATACENTER",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_NONRES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_ELECTRONIC",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "DPSACBM027SBOG",
+          "added": 0,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 20,
+          "examples": [
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 18081.1598,
+              "after": 18081.1565
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 18139.2051,
+              "after": 18139.2449
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 18212.6105,
+              "after": 18212.7323
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 18273.8803,
+              "after": 18274.628
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 18337.579,
+              "after": 18338.2647
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 18411.5984,
+              "after": 18412.2755
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 18472.752,
+              "after": 18473.4666
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 18505.6682,
+              "after": 18506.1957
+            },
+            {
+              "date": "2025-12",
+              "kind": "revised",
+              "before": 18587.4496,
+              "after": 18587.6163
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 18667.623,
+              "after": 18667.0754
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 18817.7663,
+              "after": 18816.9794
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 18952.9427,
+              "after": 18951.2937
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 19084.0413,
+              "after": 19082.6402
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 19273.3905,
+              "after": 19271.0923
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 19361.1222,
+              "after": 19358.1285
+            },
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 19410.4702,
+              "after": 19409.2799
+            },
+            {
+              "date": "2026-08",
+              "kind": "revised",
+              "before": 19542.2787,
+              "after": 19542.8082
+            },
+            {
+              "date": "2026-09",
+              "kind": "revised",
+              "before": 19636.5224,
+              "after": 19639.0197
+            },
+            {
+              "date": "2026-10",
+              "kind": "revised",
+              "before": 19793.8792,
+              "after": 19793.7358
+            },
+            {
+              "date": "2026-11",
+              "kind": "revised",
+              "before": 19888.0899,
+              "after": 19887.5752
+            }
+          ],
+          "changes": [
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 18081.1598,
+              "after": 18081.1565
+            },
+            {
+              "date": "2025-05",
+              "kind": "revised",
+              "before": 18139.2051,
+              "after": 18139.2449
+            },
+            {
+              "date": "2025-06",
+              "kind": "revised",
+              "before": 18212.6105,
+              "after": 18212.7323
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 18273.8803,
+              "after": 18274.628
+            },
+            {
+              "date": "2025-08",
+              "kind": "revised",
+              "before": 18337.579,
+              "after": 18338.2647
+            },
+            {
+              "date": "2025-09",
+              "kind": "revised",
+              "before": 18411.5984,
+              "after": 18412.2755
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 18472.752,
+              "after": 18473.4666
+            },
+            {
+              "date": "2025-11",
+              "kind": "revised",
+              "before": 18505.6682,
+              "after": 18506.1957
+            },
+            {
+              "date": "2025-12",
+              "kind": "revised",
+              "before": 18587.4496,
+              "after": 18587.6163
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 18667.623,
+              "after": 18667.0754
+            },
+            {
+              "date": "2026-02",
+              "kind": "revised",
+              "before": 18817.7663,
+              "after": 18816.9794
+            },
+            {
+              "date": "2026-03",
+              "kind": "revised",
+              "before": 18952.9427,
+              "after": 18951.2937
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 19084.0413,
+              "after": 19082.6402
+            },
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 19273.3905,
+              "after": 19271.0923
+            },
+            {
+              "date": "2026-06",
+              "kind": "revised",
+              "before": 19361.1222,
+              "after": 19358.1285
+            },
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 19410.4702,
+              "after": 19409.2799
+            },
+            {
+              "date": "2026-08",
+              "kind": "revised",
+              "before": 19542.2787,
+              "after": 19542.8082
+            },
+            {
+              "date": "2026-09",
+              "kind": "revised",
+              "before": 19636.5224,
+              "after": 19639.0197
+            },
+            {
+              "date": "2026-10",
+              "kind": "revised",
+              "before": 19793.8792,
+              "after": 19793.7358
+            },
+            {
+              "date": "2026-11",
+              "kind": "revised",
+              "before": 19888.0899,
+              "after": 19887.5752
+            }
+          ]
+        },
+        {
+          "id": "COFER_USD",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 59.8714605550738,
+              "after": 59.872917175293
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 59.4016532897949,
+              "after": 59.403995513916
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 59.4165802001953,
+              "after": 59.4190788269043
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 59.9942932128906,
+              "after": 59.9967460632324
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 60.4325828552246,
+              "after": 60.4349517822266
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 58.9506607055664,
+              "after": 58.9530982971191
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 60.1231002807617,
+              "after": 60.1240196228027
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 59.8180694580078,
+              "after": 59.8188667297363
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 59.6898078918457,
+              "after": 59.6905784606934
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 58.9796180725098,
+              "after": 58.9805145263672
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 59.5113754272461,
+              "after": 59.5122947692871
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 58.8639640808106,
+              "after": 58.8651390075684
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 57.8441162109375,
+              "after": 57.8462333679199
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 58.4082260131836,
+              "after": 58.4083404541016
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 58.3877868652344,
+              "after": 58.391242980957
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 56.9453430175781,
+              "after": 56.9484977722168
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 56.6067810058594,
+              "after": 56.6114349365234
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 56.5215682983398,
+              "after": 56.5259284973145
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 57.1790390014648,
+              "after": 57.2405166625977
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 56.704761505127,
+              "after": 56.8152313232422
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 59.8714605550738,
+              "after": 59.872917175293
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 59.4016532897949,
+              "after": 59.403995513916
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 59.4165802001953,
+              "after": 59.4190788269043
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 59.9942932128906,
+              "after": 59.9967460632324
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 60.4325828552246,
+              "after": 60.4349517822266
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 58.9506607055664,
+              "after": 58.9530982971191
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 60.1231002807617,
+              "after": 60.1240196228027
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 59.8180694580078,
+              "after": 59.8188667297363
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 59.6898078918457,
+              "after": 59.6905784606934
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 58.9796180725098,
+              "after": 58.9805145263672
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 59.5113754272461,
+              "after": 59.5122947692871
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 58.8639640808106,
+              "after": 58.8651390075684
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 57.8441162109375,
+              "after": 57.8462333679199
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 58.4082260131836,
+              "after": 58.4083404541016
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 58.3877868652344,
+              "after": 58.391242980957
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 56.9453430175781,
+              "after": 56.9484977722168
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 56.6067810058594,
+              "after": 56.6114349365234
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 56.5215682983398,
+              "after": 56.5259284973145
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 57.1790390014648,
+              "after": 57.2405166625977
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 56.704761505127,
+              "after": 56.8152313232422
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 56.3319969177246
+            }
+          ]
+        },
+        {
+          "id": "COFER_EUR",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 19.7752459126348,
+              "after": 19.7763404846191
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 19.8158092498779,
+              "after": 19.8164939880371
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 19.1775150299072,
+              "after": 19.1783046722412
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 19.0014362335205,
+              "after": 19.0021991729736
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 18.8505859375,
+              "after": 18.8513088226318
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 19.7302589416504,
+              "after": 19.7310581207275
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 18.7499256134033,
+              "after": 18.750207901001
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 18.9197483062744,
+              "after": 18.9199943542481
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 18.9005165100098,
+              "after": 18.9007568359375
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 19.2091884613037,
+              "after": 19.2094993591309
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 18.8723106384277,
+              "after": 18.8726272583008
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 18.8239688873291,
+              "after": 18.8243618011475
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 19.1516056060791,
+              "after": 19.1517314910889
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 18.9102840423584,
+              "after": 18.9113216400147
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 19.1068687438965,
+              "after": 19.1082572937012
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 20.2631721496582,
+              "after": 20.2648468017578
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 20.4843273162842,
+              "after": 20.4857501983643
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 20.349552154541,
+              "after": 20.3522415161133
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 20.0446681976318,
+              "after": 20.0459613800049
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 20.6017665863037,
+              "after": 20.6477279663086
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 19.7752459126348,
+              "after": 19.7763404846191
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 19.8158092498779,
+              "after": 19.8164939880371
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 19.1775150299072,
+              "after": 19.1783046722412
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 19.0014362335205,
+              "after": 19.0021991729736
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 18.8505859375,
+              "after": 18.8513088226318
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 19.7302589416504,
+              "after": 19.7310581207275
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 18.7499256134033,
+              "after": 18.750207901001
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 18.9197483062744,
+              "after": 18.9199943542481
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 18.9005165100098,
+              "after": 18.9007568359375
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 19.2091884613037,
+              "after": 19.2094993591309
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 18.8723106384277,
+              "after": 18.8726272583008
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 18.8239688873291,
+              "after": 18.8243618011475
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 19.1516056060791,
+              "after": 19.1517314910889
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 18.9102840423584,
+              "after": 18.9113216400147
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 19.1068687438965,
+              "after": 19.1082572937012
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 20.2631721496582,
+              "after": 20.2648468017578
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 20.4843273162842,
+              "after": 20.4857501983643
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 20.349552154541,
+              "after": 20.3522415161133
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 20.0446681976318,
+              "after": 20.0459613800049
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 20.6017665863037,
+              "after": 20.6477279663086
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 20.603157043457
+            }
+          ]
+        },
+        {
+          "id": "COFER_CNY",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.71344940265246,
+              "after": 2.7136025428772
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.85170125961304,
+              "after": 2.85180187225342
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.84943890571594,
+              "after": 2.84955906867981
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.78062248229981,
+              "after": 2.78073644638062
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.61343908309937,
+              "after": 2.61354160308838
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.55056500434876,
+              "after": 2.5506706237793
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 2.60709095001221,
+              "after": 2.60713076591492
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 2.47479248046875,
+              "after": 2.47482562065125
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 2.43515157699585,
+              "after": 2.43518304824829
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.33853340148926,
+              "after": 2.33857202529907
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.1372013092041,
+              "after": 2.13723802566528
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.07641768455505,
+              "after": 2.07646226882935
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.11684918403626,
+              "after": 2.11695218086243
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.06520533561707,
+              "after": 2.06542491912842
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 1.9644318819046,
+              "after": 1.96467065811157
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 1.97757542133331,
+              "after": 1.97782289981842
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 1.94697761535645,
+              "after": 1.94720363616943
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 1.96401572227478,
+              "after": 1.96424579620361
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 1.98394763469696,
+              "after": 1.98642134666443
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.113844871521,
+              "after": 2.04896521568298
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.71344940265246,
+              "after": 2.7136025428772
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.85170125961304,
+              "after": 2.85180187225342
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.84943890571594,
+              "after": 2.84955906867981
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.78062248229981,
+              "after": 2.78073644638062
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.61343908309937,
+              "after": 2.61354160308838
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.55056500434876,
+              "after": 2.5506706237793
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 2.60709095001221,
+              "after": 2.60713076591492
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 2.47479248046875,
+              "after": 2.47482562065125
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 2.43515157699585,
+              "after": 2.43518304824829
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.33853340148926,
+              "after": 2.33857202529907
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.1372013092041,
+              "after": 2.13723802566528
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.07641768455505,
+              "after": 2.07646226882935
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.11684918403626,
+              "after": 2.11695218086243
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.06520533561707,
+              "after": 2.06542491912842
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 1.9644318819046,
+              "after": 1.96467065811157
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 1.97757542133331,
+              "after": 1.97782289981842
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 1.94697761535645,
+              "after": 1.94720363616943
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 1.96401572227478,
+              "after": 1.96424579620361
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 1.98394763469696,
+              "after": 1.98642134666443
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.113844871521,
+              "after": 2.04896521568298
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 2.05988264083862
+            }
+          ]
+        },
+        {
+          "id": "COFER_JPY",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 5.64127639525457,
+              "after": 5.64158821105957
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 5.50423860549927,
+              "after": 5.50442838668823
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 5.60538721084595,
+              "after": 5.60561752319336
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 5.37306022644043,
+              "after": 5.37327575683594
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 5.12240743637085,
+              "after": 5.12260437011719
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 5.44078826904297,
+              "after": 5.4410080909729
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 5.37544870376587,
+              "after": 5.37552928924561
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 5.47859287261963,
+              "after": 5.47866439819336
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 5.21624755859375,
+              "after": 5.21631383895874
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 5.4413800239563,
+              "after": 5.44146823883057
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 5.46329689025879,
+              "after": 5.46338844299316
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 5.5187029838562,
+              "after": 5.51881837844849
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 5.65268802642822,
+              "after": 5.65271472930908
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 5.64029550552368,
+              "after": 5.6406102180481
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 5.76043224334717,
+              "after": 5.76084470748901
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 5.66881465911865,
+              "after": 5.66927289962769
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 5.81111145019531,
+              "after": 5.81151437759399
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 5.80728530883789,
+              "after": 5.80775308609009
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 5.43447685241699,
+              "after": 5.46131134033203
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 4.9647741317749,
+              "after": 5.19638442993164
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 5.64127639525457,
+              "after": 5.64158821105957
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 5.50423860549927,
+              "after": 5.50442838668823
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 5.60538721084595,
+              "after": 5.60561752319336
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 5.37306022644043,
+              "after": 5.37327575683594
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 5.12240743637085,
+              "after": 5.12260437011719
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 5.44078826904297,
+              "after": 5.4410080909729
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 5.37544870376587,
+              "after": 5.37552928924561
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 5.47859287261963,
+              "after": 5.47866439819336
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 5.21624755859375,
+              "after": 5.21631383895874
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 5.4413800239563,
+              "after": 5.44146823883057
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 5.46329689025879,
+              "after": 5.46338844299316
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 5.5187029838562,
+              "after": 5.51881837844849
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 5.65268802642822,
+              "after": 5.65271472930908
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 5.64029550552368,
+              "after": 5.6406102180481
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 5.76043224334717,
+              "after": 5.76084470748901
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 5.66881465911865,
+              "after": 5.66927289962769
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 5.81111145019531,
+              "after": 5.81151437759399
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 5.80728530883789,
+              "after": 5.80775308609009
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 5.43447685241699,
+              "after": 5.46131134033203
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 4.9647741317749,
+              "after": 5.19638442993164
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 5.50307655334473
+            }
+          ]
+        },
+        {
+          "id": "COFER_GBP",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 4.74118517167343,
+              "after": 4.74144887924194
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 4.88059329986572,
+              "after": 4.88076257705689
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 4.90567970275879,
+              "after": 4.90588283538818
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 4.88703346252441,
+              "after": 4.88723039627075
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 4.75067329406738,
+              "after": 4.75085687637329
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 5.04351329803467,
+              "after": 5.04371881484985
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 4.6345739364624,
+              "after": 4.63464403152466
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 4.69672155380249,
+              "after": 4.69678354263306
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 4.83104801177979,
+              "after": 4.83110952377319
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 4.78724718093872,
+              "after": 4.78732490539551
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 4.82227849960327,
+              "after": 4.82235956192017
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 4.77633476257324,
+              "after": 4.77643489837647
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 4.85488939285278,
+              "after": 4.85493135452271
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 4.59764289855957,
+              "after": 4.59790372848511
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 4.61033391952515,
+              "after": 4.61067628860474
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 4.7153582572937,
+              "after": 4.71575736999512
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 4.50924253463745,
+              "after": 4.50954961776733
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 4.42061471939087,
+              "after": 4.42092990875244
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 4.41063404083252,
+              "after": 4.40871620178223
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 4.57258176803589,
+              "after": 4.50318431854248
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 4.74118517167343,
+              "after": 4.74144887924194
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 4.88059329986572,
+              "after": 4.88076257705689
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 4.90567970275879,
+              "after": 4.90588283538818
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 4.88703346252441,
+              "after": 4.88723039627075
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 4.75067329406738,
+              "after": 4.75085687637329
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 5.04351329803467,
+              "after": 5.04371881484985
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 4.6345739364624,
+              "after": 4.63464403152466
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 4.69672155380249,
+              "after": 4.69678354263306
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 4.83104801177979,
+              "after": 4.83110952377319
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 4.78724718093872,
+              "after": 4.78732490539551
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 4.82227849960327,
+              "after": 4.82235956192017
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 4.77633476257324,
+              "after": 4.77643489837647
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 4.85488939285278,
+              "after": 4.85493135452271
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 4.59764289855957,
+              "after": 4.59790372848511
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 4.61033391952515,
+              "after": 4.61067628860474
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 4.7153582572937,
+              "after": 4.71575736999512
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 4.50924253463745,
+              "after": 4.50954961776733
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 4.42061471939087,
+              "after": 4.42092990875244
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 4.41063404083252,
+              "after": 4.40871620178223
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 4.57258176803589,
+              "after": 4.50318431854248
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 4.66803312301636
+            }
+          ]
+        },
+        {
+          "id": "COFER_AUD",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 1.95653185907574,
+              "after": 1.95664095878601
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.00510263442993,
+              "after": 2.00517225265503
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.06535792350769,
+              "after": 2.06544351577759
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.06409192085266,
+              "after": 2.06417512893677
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.18981385231018,
+              "after": 2.18989825248718
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.23956537246704,
+              "after": 2.23965644836426
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 1.92138850688934,
+              "after": 1.92141759395599
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 1.8989382982254,
+              "after": 1.89896321296692
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 1.96841478347778,
+              "after": 1.96843993663788
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.08758854866028,
+              "after": 2.08762240409851
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.10727906227112,
+              "after": 2.1073145866394
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.18794274330139,
+              "after": 2.18798875808716
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.23912811279297,
+              "after": 2.23914551734924
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.03618621826172,
+              "after": 2.03629899024963
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 1.9931263923645,
+              "after": 1.99327456951141
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 2.05996346473694,
+              "after": 2.06013751029968
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 2.060227394104,
+              "after": 2.06037187576294
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 2.03236746788025,
+              "after": 2.03251886367798
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 2.11252307891846,
+              "after": 2.11129927635193
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.2452392578125,
+              "after": 2.24231863021851
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 1.95653185907574,
+              "after": 1.95664095878601
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.00510263442993,
+              "after": 2.00517225265503
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.06535792350769,
+              "after": 2.06544351577759
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.06409192085266,
+              "after": 2.06417512893677
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.18981385231018,
+              "after": 2.18989825248718
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.23956537246704,
+              "after": 2.23965644836426
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 1.92138850688934,
+              "after": 1.92141759395599
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 1.8989382982254,
+              "after": 1.89896321296692
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 1.96841478347778,
+              "after": 1.96843993663788
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.08758854866028,
+              "after": 2.08762240409851
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.10727906227112,
+              "after": 2.1073145866394
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.18794274330139,
+              "after": 2.18798875808716
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.23912811279297,
+              "after": 2.23914551734924
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.03618621826172,
+              "after": 2.03629899024963
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 1.9931263923645,
+              "after": 1.99327456951141
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 2.05996346473694,
+              "after": 2.06013751029968
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 2.060227394104,
+              "after": 2.06037187576294
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 2.03236746788025,
+              "after": 2.03251886367798
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 2.11252307891846,
+              "after": 2.11129927635193
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.2452392578125,
+              "after": 2.24231863021851
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 2.38904190063477
+            }
+          ]
+        },
+        {
+          "id": "COFER_CAD",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.26535609779405,
+              "after": 2.26548171043396
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.43307542800903,
+              "after": 2.43315958976746
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.55767488479614,
+              "after": 2.55778050422669
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.59753060340881,
+              "after": 2.59763503074646
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.57918214797974,
+              "after": 2.57928109169006
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.48738050460815,
+              "after": 2.48748159408569
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 2.34924077987671,
+              "after": 2.349276304245
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 2.46653175354004,
+              "after": 2.4665641784668
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 2.41992259025574,
+              "after": 2.41995334625244
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.51280570030212,
+              "after": 2.51284670829773
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.50166630744934,
+              "after": 2.50170826911926
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.65953969955444,
+              "after": 2.65959525108337
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.75981974601746,
+              "after": 2.75984239578247
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.8432776927948,
+              "after": 2.84343409538269
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 2.63690543174744,
+              "after": 2.6370964050293
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 2.6315450668335,
+              "after": 2.63176655769348
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 2.66735529899597,
+              "after": 2.66754221916199
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 2.50586247444153,
+              "after": 2.50604605674744
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 2.4769139289856,
+              "after": 2.47598338127136
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.47165417671204,
+              "after": 2.48522186279297
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.26535609779405,
+              "after": 2.26548171043396
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.43307542800903,
+              "after": 2.43315958976746
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 2.55767488479614,
+              "after": 2.55778050422669
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 2.59753060340881,
+              "after": 2.59763503074646
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 2.57918214797974,
+              "after": 2.57928109169006
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 2.48738050460815,
+              "after": 2.48748159408569
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 2.34924077987671,
+              "after": 2.349276304245
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 2.46653175354004,
+              "after": 2.4665641784668
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 2.41992259025574,
+              "after": 2.41995334625244
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 2.51280570030212,
+              "after": 2.51284670829773
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 2.50166630744934,
+              "after": 2.50170826911926
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 2.65953969955444,
+              "after": 2.65959525108337
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 2.75981974601746,
+              "after": 2.75984239578247
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 2.8432776927948,
+              "after": 2.84343409538269
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 2.63690543174744,
+              "after": 2.6370964050293
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 2.6315450668335,
+              "after": 2.63176655769348
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 2.66735529899597,
+              "after": 2.66754221916199
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 2.50586247444153,
+              "after": 2.50604605674744
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 2.4769139289856,
+              "after": 2.47598338127136
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 2.47165417671204,
+              "after": 2.48522186279297
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 2.50968527793884
+            }
+          ]
+        },
+        {
+          "id": "COFER_CHF",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 0.187110280699676,
+              "after": 0.187120869755745
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 0.162212297320366,
+              "after": 0.16222819685936
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 0.24008309841156,
+              "after": 0.240093186497688
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 0.233064204454422,
+              "after": 0.233073696494103
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 0.219351381063461,
+              "after": 0.219359889626503
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 0.219924122095108,
+              "after": 0.219933107495308
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 0.257557660341263,
+              "after": 0.257561564445496
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 0.194501668214798,
+              "after": 0.194504246115685
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 0.18927127122879,
+              "after": 0.189273700118065
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 0.199402883648872,
+              "after": 0.19940647482872
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 0.196636602282524,
+              "after": 0.19663992524147
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 0.197607830166817,
+              "after": 0.19761198759079
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 0.197536125779152,
+              "after": 0.197550356388092
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 0.219250097870827,
+              "after": 0.219261258840561
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 0.227729976177216,
+              "after": 0.227748811244965
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 0.217518210411072,
+              "after": 0.217539981007576
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 0.221888184547424,
+              "after": 0.221916943788528
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 0.222140416502953,
+              "after": 0.222159326076508
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 0.238891169428825,
+              "after": 0.238791465759277
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 0.267808198928833,
+              "after": 0.263833165168762
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 0.187110280699676,
+              "after": 0.187120869755745
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 0.162212297320366,
+              "after": 0.16222819685936
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 0.24008309841156,
+              "after": 0.240093186497688
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 0.233064204454422,
+              "after": 0.233073696494103
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 0.219351381063461,
+              "after": 0.219359889626503
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 0.219924122095108,
+              "after": 0.219933107495308
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 0.257557660341263,
+              "after": 0.257561564445496
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 0.194501668214798,
+              "after": 0.194504246115685
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 0.18927127122879,
+              "after": 0.189273700118065
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 0.199402883648872,
+              "after": 0.19940647482872
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 0.196636602282524,
+              "after": 0.19663992524147
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 0.197607830166817,
+              "after": 0.19761198759079
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 0.197536125779152,
+              "after": 0.197550356388092
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 0.219250097870827,
+              "after": 0.219261258840561
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 0.227729976177216,
+              "after": 0.227748811244965
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 0.217518210411072,
+              "after": 0.217539981007576
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 0.221888184547424,
+              "after": 0.221916943788528
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 0.222140416502953,
+              "after": 0.222159326076508
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 0.238891169428825,
+              "after": 0.238791465759277
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 0.267808198928833,
+              "after": 0.263833165168762
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 0.244691804051399
+            }
+          ]
+        },
+        {
+          "id": "COFER_OTHER",
+          "added": 1,
+          "filled": 0,
+          "revised": 20,
+          "withdrawn": 0,
+          "total": 21,
+          "examples": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.84838432514145,
+              "after": 2.84486126899719
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.94561457633972,
+              "after": 2.9419572353363
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 3.18228244781494,
+              "after": 3.17823910713196
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 3.0688681602478,
+              "after": 3.06492829322815
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 3.24196290969849,
+              "after": 3.23819971084595
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 3.33734130859375,
+              "after": 3.33337426185608
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 3.98167490959168,
+              "after": 3.9802143573761
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 4.05210590362549,
+              "after": 4.05083417892456
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 4.34961891174316,
+              "after": 4.34839200973511
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 4.44423580169678,
+              "after": 4.4427433013916
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 4.38795518875122,
+              "after": 4.38642978668213
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 4.89552021026611,
+              "after": 4.89358615875244
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 5.18336582183838,
+              "after": 5.18089914321899
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 5.27962970733643,
+              "after": 5.27740430831909
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 5.31238603591919,
+              "after": 5.30618858337402
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 5.52070951461792,
+              "after": 5.51435613632202
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 5.69208955764771,
+              "after": 5.68471574783325
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 6.1765923500061,
+              "after": 6.16817760467529
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 6.11890554428101,
+              "after": 6.03099966049194
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 6.05756902694702,
+              "after": 5.79713153839111
+            }
+          ],
+          "changes": [
+            {
+              "date": "2021-07",
+              "kind": "revised",
+              "before": 2.84838432514145,
+              "after": 2.84486126899719
+            },
+            {
+              "date": "2021-10",
+              "kind": "revised",
+              "before": 2.94561457633972,
+              "after": 2.9419572353363
+            },
+            {
+              "date": "2022-01",
+              "kind": "revised",
+              "before": 3.18228244781494,
+              "after": 3.17823910713196
+            },
+            {
+              "date": "2022-04",
+              "kind": "revised",
+              "before": 3.0688681602478,
+              "after": 3.06492829322815
+            },
+            {
+              "date": "2022-07",
+              "kind": "revised",
+              "before": 3.24196290969849,
+              "after": 3.23819971084595
+            },
+            {
+              "date": "2022-10",
+              "kind": "revised",
+              "before": 3.33734130859375,
+              "after": 3.33337426185608
+            },
+            {
+              "date": "2023-01",
+              "kind": "revised",
+              "before": 3.98167490959168,
+              "after": 3.9802143573761
+            },
+            {
+              "date": "2023-04",
+              "kind": "revised",
+              "before": 4.05210590362549,
+              "after": 4.05083417892456
+            },
+            {
+              "date": "2023-07",
+              "kind": "revised",
+              "before": 4.34961891174316,
+              "after": 4.34839200973511
+            },
+            {
+              "date": "2023-10",
+              "kind": "revised",
+              "before": 4.44423580169678,
+              "after": 4.4427433013916
+            },
+            {
+              "date": "2024-01",
+              "kind": "revised",
+              "before": 4.38795518875122,
+              "after": 4.38642978668213
+            },
+            {
+              "date": "2024-04",
+              "kind": "revised",
+              "before": 4.89552021026611,
+              "after": 4.89358615875244
+            },
+            {
+              "date": "2024-07",
+              "kind": "revised",
+              "before": 5.18336582183838,
+              "after": 5.18089914321899
+            },
+            {
+              "date": "2024-10",
+              "kind": "revised",
+              "before": 5.27962970733643,
+              "after": 5.27740430831909
+            },
+            {
+              "date": "2025-01",
+              "kind": "revised",
+              "before": 5.31238603591919,
+              "after": 5.30618858337402
+            },
+            {
+              "date": "2025-04",
+              "kind": "revised",
+              "before": 5.52070951461792,
+              "after": 5.51435613632202
+            },
+            {
+              "date": "2025-07",
+              "kind": "revised",
+              "before": 5.69208955764771,
+              "after": 5.68471574783325
+            },
+            {
+              "date": "2025-10",
+              "kind": "revised",
+              "before": 6.1765923500061,
+              "after": 6.16817760467529
+            },
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 6.11890554428101,
+              "after": 6.03099966049194
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 6.05756902694702,
+              "after": 5.79713153839111
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 5.69043397903442
+            }
+          ]
+        },
+        {
+          "id": "COFER_IMPUTED",
+          "added": 1,
+          "filled": 0,
+          "revised": 2,
+          "withdrawn": 0,
+          "total": 3,
+          "examples": [
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 9.92,
+              "after": 9.84
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 10.58,
+              "after": 9.94
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 10.89
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-01",
+              "kind": "revised",
+              "before": 9.92,
+              "after": 9.84
+            },
+            {
+              "date": "2026-04",
+              "kind": "revised",
+              "before": 10.58,
+              "after": 9.94
+            },
+            {
+              "date": "2026-07",
+              "kind": "added",
+              "before": null,
+              "after": 10.89
+            }
+          ]
+        },
+        {
+          "id": "TIC_TOTAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_JAPAN",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_CHINA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_UK",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_OFFICIAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_TOTAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_LOANS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_SECURITIES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        }
+      ]
+    },
     {
       "checkedAt": "2026-12-18T07:07:26.208Z",
       "checkStartedAt": "2026-12-18T07:07:26.208Z",
@@ -24690,636 +27852,7 @@
           "changes": []
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-16T08:32:35.352Z",
-      "checkStartedAt": "2026-11-16T08:32:35.352Z",
-      "checkCompletedAt": "2026-11-16T08:33:50.366Z",
-      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/43832011846",
-      "changes": [
-        {
-          "id": "CPIAUCNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIUFDNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIENGNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "MCOILWTICO",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FEDFUNDS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CUUR0000SAH1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CEU0500000003",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "M2SL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "PCEPILFE",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "T5YIFR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "DGS10",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "DFII10",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "DTWEXBGS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "WALCL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYPUGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFSGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYOINT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FP.CPI.TOTL.ZG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "GPR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GSCPI",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_FOOD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_MEAT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_DAIRY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_CEREALS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_OILS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_SUGAR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "OPHNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "ULCNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COMPNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "PNFIC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "A679RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B985RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B935RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPN22112CS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CUUR0000SEHF01",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GDPC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CE16OV",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPG3344S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "MHHNGSP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_DATACENTER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_NONRES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_ELECTRONIC",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "DPSACBM027SBOG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_USD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_EUR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CNY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_JPY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_GBP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_AUD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CAD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CHF",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_OTHER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_IMPUTED",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_JAPAN",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_CHINA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_UK",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_OFFICIAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_LOANS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_SECURITIES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        }
-      ]
     }
   ],
-  "lastSuccessfulCheckCompletedAt": "2026-12-18T07:08:08.823Z"
+  "lastSuccessfulCheckCompletedAt": "2026-12-19T06:27:49.874Z"
 }
