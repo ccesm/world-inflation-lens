@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:48:52.486Z",
+  "updatedAt": "2026-12-22T07:55:42.925Z",
   "application": {
     "version": "1.4.1",
     "codeCommit": "f81918414717e21458547f231d53cc7fc2b7f5e9",
     "snapshotCommit": "15f0ad4f0f04ef92bbd672025b17fd7a954285ed"
   },
   "lastAttempt": {
-    "runId": "50754277439",
+    "runId": "51004802088",
     "attempt": "1",
-    "startedAt": "2026-12-21T07:47:51Z",
-    "completedAt": "2026-12-21T07:48:52.486Z",
+    "startedAt": "2026-12-22T07:54:14Z",
+    "completedAt": "2026-12-22T07:55:42.925Z",
     "refreshResult": "FAILED",
     "buildResult": "failure",
     "deploymentResult": "skipped",
@@ -20,12 +20,12 @@
     "version": "1.4.1"
   },
   "data": {
-    "checkStartedAt": "2026-12-21T07:48:12.346Z",
-    "checkCompletedAt": "2026-12-21T07:48:17.595Z",
+    "checkStartedAt": "2026-12-22T07:54:39.389Z",
+    "checkCompletedAt": "2026-12-22T07:54:59.290Z",
     "lastSuccessfulCheck": "2026-12-19T06:54:45.114Z",
     "lastSuccessfulCheckStartedAt": "2026-12-19T06:54:01.032Z",
     "legacySuccessfulCheckRecordedAt": "2026-10-02T04:03:43.319Z",
-    "lastAttemptAt": "2026-12-21T07:48:12.346Z",
+    "lastAttemptAt": "2026-12-22T07:54:39.389Z",
     "result": "FAILED"
   },
   "deployment": {
@@ -37,7 +37,7 @@
   },
   "notification": {
     "result": "ACCEPTED_BY_GMAIL",
-    "updatedAt": "2026-12-21T07:48:52.486Z"
+    "updatedAt": "2026-12-22T07:55:42.925Z"
   },
   "freshness": {
     "asOf": "2026-12-19T06:57:17.467Z",
@@ -51,115 +51,115 @@
     "CPIAUCNS": {
       "sourceUpdatedAt": "2026-12-10T14:03:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:12.619Z",
+      "checkedAt": "2026-12-22T07:54:39.843Z",
       "changed": null
     },
     "CPIUFDNS": {
       "sourceUpdatedAt": "2026-12-10T14:04:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:12.877Z",
+      "checkedAt": "2026-12-22T07:54:40.085Z",
       "changed": null
     },
     "CPIENGNS": {
       "sourceUpdatedAt": "2026-12-10T14:03:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:13.124Z",
+      "checkedAt": "2026-12-22T07:54:40.272Z",
       "changed": null
     },
     "MCOILWTICO": {
       "sourceUpdatedAt": "2026-12-02T18:17:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:13.399Z",
+      "checkedAt": "2026-12-22T07:54:40.467Z",
       "changed": null
     },
     "FEDFUNDS": {
       "sourceUpdatedAt": "2026-12-01T21:16:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:13.693Z",
+      "checkedAt": "2026-12-22T07:54:40.629Z",
       "changed": null
     },
     "CUUR0000SAH1": {
       "sourceUpdatedAt": "2026-12-10T14:04:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:13.942Z",
+      "checkedAt": "2026-12-22T07:54:41.312Z",
       "changed": null
     },
     "CEU0500000003": {
       "sourceUpdatedAt": "2026-12-04T13:48:00.000Z",
       "latestAvailableObservationDate": "2026-11",
-      "checkedAt": "2026-12-21T07:48:14.191Z",
+      "checkedAt": "2026-12-22T07:54:41.486Z",
       "changed": null
     },
     "M2SL": {
       "sourceUpdatedAt": "2026-11-24T18:02:00.000Z",
       "latestAvailableObservationDate": "2026-10",
-      "checkedAt": "2026-12-21T07:48:14.454Z",
+      "checkedAt": "2026-12-22T07:54:41.672Z",
       "changed": null
     },
     "PCEPILFE": {
       "sourceUpdatedAt": "2026-11-25T13:42:00.000Z",
       "latestAvailableObservationDate": "2026-10",
-      "checkedAt": "2026-12-21T07:48:14.524Z",
+      "checkedAt": "2026-12-22T07:54:42.252Z",
       "changed": null
     },
     "T5YIFR": {
-      "sourceUpdatedAt": "2026-12-18T22:03:00.000Z",
-      "latestAvailableObservationDate": "2026-12-18",
-      "checkedAt": "2026-12-21T07:48:14.815Z",
+      "sourceUpdatedAt": "2026-12-21T22:02:00.000Z",
+      "latestAvailableObservationDate": "2026-12-21",
+      "checkedAt": "2026-12-22T07:54:42.548Z",
       "changed": null
     },
     "DGS10": {
-      "sourceUpdatedAt": "2026-12-18T21:16:00.000Z",
-      "latestAvailableObservationDate": "2026-12-17",
-      "checkedAt": "2026-12-21T07:48:15.229Z",
+      "sourceUpdatedAt": "2026-12-21T21:17:00.000Z",
+      "latestAvailableObservationDate": "2026-12-18",
+      "checkedAt": "2026-12-22T07:54:42.669Z",
       "changed": null
     },
     "DFII10": {
-      "sourceUpdatedAt": "2026-12-18T21:16:00.000Z",
-      "latestAvailableObservationDate": "2026-12-17",
-      "checkedAt": "2026-12-21T07:48:15.320Z",
+      "sourceUpdatedAt": "2026-12-21T21:17:00.000Z",
+      "latestAvailableObservationDate": "2026-12-18",
+      "checkedAt": "2026-12-22T07:54:42.736Z",
       "changed": null
     },
     "DTWEXBGS": {
-      "sourceUpdatedAt": "2026-12-14T21:17:00.000Z",
-      "latestAvailableObservationDate": "2026-12-11",
-      "checkedAt": "2026-12-21T07:48:15.398Z",
+      "sourceUpdatedAt": "2026-12-21T21:17:00.000Z",
+      "latestAvailableObservationDate": "2026-12-18",
+      "checkedAt": "2026-12-22T07:54:43.079Z",
       "changed": null
     },
     "WALCL": {
       "sourceUpdatedAt": "2026-12-17T21:32:00.000Z",
       "latestAvailableObservationDate": "2026-12-16",
-      "checkedAt": "2026-12-21T07:48:15.460Z",
+      "checkedAt": "2026-12-22T07:54:43.240Z",
       "changed": null
     },
     "FYPUGDA188S": {
       "sourceUpdatedAt": "2026-10-29T00:22:00.000Z",
       "latestAvailableObservationDate": "2025-01-01",
-      "checkedAt": "2026-12-21T07:48:15.663Z",
+      "checkedAt": "2026-12-22T07:54:43.403Z",
       "changed": null
     },
     "FYFSGDA188S": {
       "sourceUpdatedAt": "2026-10-29T00:22:00.000Z",
       "latestAvailableObservationDate": "2025-01-01",
-      "checkedAt": "2026-12-21T07:48:15.886Z",
+      "checkedAt": "2026-12-22T07:54:43.659Z",
       "changed": null
     },
     "FYOINT": {
       "sourceUpdatedAt": "2026-10-29T00:17:00.000Z",
       "latestAvailableObservationDate": "2026-09-30",
-      "checkedAt": "2026-12-21T07:48:16.134Z",
+      "checkedAt": "2026-12-22T07:54:44.183Z",
       "changed": null
     },
     "FYFR": {
       "sourceUpdatedAt": "2026-10-29T00:17:00.000Z",
       "latestAvailableObservationDate": "2026-09-30",
-      "checkedAt": "2026-12-21T07:48:16.349Z",
+      "checkedAt": "2026-12-22T07:54:44.338Z",
       "changed": null
     },
     "FP.CPI.TOTL.ZG": {
       "sourceUpdatedAt": "2026-12-16",
       "latestAvailableObservationDate": "2025",
-      "checkedAt": "2026-12-21T07:48:17.565Z",
+      "checkedAt": "2026-12-22T07:54:59.251Z",
       "changed": null
     }
   }
