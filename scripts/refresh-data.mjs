@@ -9,7 +9,7 @@ import { prepareExternal } from './lib/external-ingestion.mjs'
 import { compareExternal, replaceBundle, validateExternal } from './lib/external.mjs'
 import { parseFredTable } from './lib/fredTable.mjs'
 import { monitorSources } from './lib/monitorSources.mjs'
-import { diffObservations, parseWorldBank, worldPoints, summarizeChanges } from './lib/refresh.mjs'
+import { diffObservations, parseWorldBank, worldPoints, summarizeChanges, reviewedDates } from './lib/refresh.mjs'
 import { writeCheckReport } from './lib/statusFiles.mjs'
 import { readFileSync } from 'node:fs'
 import { downloadData } from './lib/data-download.mjs'
@@ -64,13 +64,13 @@ const nextWorld = parseWorldBank(countryResponse, response, definition, world, c
 assert.ok(nextWorld.metadata.sourceUpdatedAt >= world.metadata.sourceUpdatedAt, 'World Bank source date regressed')
 const availableWorldYears=Object.values(nextWorld.values).flatMap(values=>values.flatMap((value,i)=>Number.isFinite(value)?[nextWorld.metadata.startYear+i]:[]))
 report.seriesChecks[nextWorld.metadata.indicator]={sourceUpdatedAt:nextWorld.metadata.sourceUpdatedAt,latestAvailableObservationDate:availableWorldYears.length?String(Math.max(...new Set(availableWorldYears))):null,checkedAt:new Date().toISOString()}
-const changes = series.map((next, i) => summarizeChanges(next.id, diffObservations(oldSeries[i].observations, next.observations)))
+const changes = series.map((next, i) => summarizeChanges(next.id, diffObservations(oldSeries[i].observations, next.observations, { label: next.id })))
 // Validate withdrawals per country as well as across the complete dataset.
 for (const country of countries) {
   const points = data => data.values[country.id].map((value, i) => ({ date: String(data.metadata.startYear + i), value }))
-  diffObservations(points(world), points(nextWorld))
+  diffObservations(points(world), points(nextWorld), { label: `${world.metadata.indicator} ${country.id}`, reviewed: reviewedDates(country.id, world.metadata.sourceUpdatedAt) })
 }
-changes.push(summarizeChanges(world.metadata.indicator, diffObservations(worldPoints(world), worldPoints(nextWorld))))
+changes.push(summarizeChanges(world.metadata.indicator, diffObservations(worldPoints(world), worldPoints(nextWorld), { label: world.metadata.indicator })))
 const external = await prepareExternal({ input, checkedAt })
 validateExternal(await read('data/external/sipri-military.json')) // Annual source is intentionally not downloaded.
 for (const [id, next] of Object.entries(external)) { changes.push(...compareExternal(await read(`data/external/${id}.json`), next));next.series.forEach(s=>capture({...next.metadata,...s})) }
