@@ -1,6 +1,18 @@
 import assert from 'node:assert/strict'
 
-export function diffObservations(before, after) {
+// Large source withdrawals accepted after manual review. Each entry is limited to exact
+// observations and to one prior snapshot vintage, so it expires once that snapshot is replaced.
+// NPL: WDI's 2026-12-16 release blanked 2017-2025 in both FP.CPI.TOTL and FP.CPI.TOTL.ZG
+// (checked against the World Bank API on 2026-12-27). The values become null, never filled.
+export const reviewedWorldWithdrawals = [
+  { countryId: 'NPL', priorSourceUpdatedAt: '2026-11-11', dates: ['2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'] },
+]
+
+export function reviewedDates(countryId, priorSourceUpdatedAt) {
+  return reviewedWorldWithdrawals.find(r => r.countryId === countryId && r.priorSourceUpdatedAt === priorSourceUpdatedAt)?.dates ?? []
+}
+
+export function diffObservations(before, after, { label = '', reviewed = [] } = {}) {
   const previous = new Map(before.map(p => [p.date, p.value]))
   const next = new Map(after.map(p => [p.date, p.value]))
   for (const date of previous.keys()) assert.ok(next.has(date), `Observation removed: ${date}`)
@@ -13,8 +25,8 @@ export function diffObservations(before, after) {
     }
   }
   const priorCount = before.filter(p => p.value !== null).length
-  const withdrawn = changes.filter(p => p.kind === 'withdrawn').length
-  assert.ok(withdrawn <= Math.max(1, priorCount * .05), 'More than 5% of published observations withdrawn; manual review required')
+  const withdrawn = changes.filter(p => p.kind === 'withdrawn' && !reviewed.includes(p.date)).map(p => p.date)
+  assert.ok(withdrawn.length <= Math.max(1, priorCount * .05), `More than 5% of published observations withdrawn; manual review required${label && ` (${label})`}: ${withdrawn.length} of ${priorCount}, ${withdrawn.slice(0, 20).join(', ')}`)
   return changes
 }
 

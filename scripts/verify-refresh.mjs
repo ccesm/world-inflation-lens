@@ -7,7 +7,7 @@ import { readFile, writeFile, mkdir, mkdtemp, cp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
-import { diffObservations, parseWorldBank } from './lib/refresh.mjs'
+import { diffObservations, parseWorldBank, reviewedDates } from './lib/refresh.mjs'
 import { observationStatus, checkOverdue } from '../src/utils/dataStatus.js'
 import { driverHash, readDriverLink } from '../src/utils/driverLinks.js'
 
@@ -16,6 +16,14 @@ const after = [{ date: '1', value: 2 }, { date: '2', value: 3 }, { date: '3', va
 assert.deepEqual(diffObservations(before, after).map(p => p.kind), ['revised', 'filled', 'withdrawn', 'added'])
 assert.throws(() => diffObservations(before, after.slice(1)), /removed/)
 assert.throws(() => diffObservations(Array.from({ length: 40 }, (_, i) => ({ date: String(i), value: 10 })), Array.from({ length: 40 }, (_, i) => ({ date: String(i), value: i < 3 ? null : 10 }))), /5%/)
+// A reviewed withdrawal covers only its exact country, dates and prior snapshot vintage.
+const annual = blank => Array.from({ length: 61 }, (_, i) => ({ date: String(1965 + i), value: blank(1965 + i) ? null : 5 }))
+const nepal = reviewedDates('NPL', '2026-11-11')
+assert.equal(diffObservations(annual(() => false), annual(y => y >= 2017), { reviewed: nepal }).length, 9)
+assert.throws(() => diffObservations(annual(() => false), annual(y => y >= 2017), { label: 'NPL' }), /5%.*\(NPL\): 9 of 61, 2017/)
+assert.throws(() => diffObservations(annual(() => false), annual(y => y >= 2013), { reviewed: nepal }), /4 of 61, 2013, 2014, 2015, 2016/)
+assert.deepEqual(reviewedDates('NPL', '2026-12-16'), [])
+assert.deepEqual(reviewedDates('IND', '2026-11-11'), [])
 assert.equal(observationStatus([{ date: '2026-03', value: 0 }, { date: '2026-04', value: null }], 'monthly', new Date('2026-07-01')).latest, '2026-03')
 assert.equal(observationStatus([{ date: '2026-03', value: 0 }], 'monthly', new Date('2026-07-01')).old, true)
 assert.equal(observationStatus([{ date: '2024', value: 1 }], 'annual', new Date('2026-07-01')).old, false)
