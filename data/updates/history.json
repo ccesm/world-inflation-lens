@@ -1,7 +1,971 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheck": "2026-12-19T06:54:01.032Z",
+  "lastSuccessfulCheck": "2026-12-27T16:57:29.934Z",
   "runs": [
+    {
+      "checkedAt": "2026-12-27T16:57:29.934Z",
+      "checkStartedAt": "2026-12-27T16:57:29.934Z",
+      "checkCompletedAt": "2026-12-27T16:58:45.003Z",
+      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/52140918188",
+      "changes": [
+        {
+          "id": "CPIAUCNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIUFDNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CPIENGNS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "MCOILWTICO",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FEDFUNDS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CUUR0000SAH1",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "CEU0500000003",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "M2SL",
+          "added": 1,
+          "filled": 0,
+          "revised": 2,
+          "withdrawn": 0,
+          "total": 3,
+          "examples": [
+            {
+              "date": "2026-05",
+              "kind": "revised",
+              "before": 22980.8,
+              "after": 22980.7
+            },
+            {
+              "date": "2026-10",
+              "kind": "revised",
+              "before": 23532.8,
+              "after": 23532.1
+            },
+            {
+              "date": "2026-11",
+              "kind": "added",
+              "before": null,
+              "after": 23623.4
+            }
+          ]
+        },
+        {
+          "id": "PCEPILFE",
+          "added": 1,
+          "filled": 0,
+          "revised": 4,
+          "withdrawn": 0,
+          "total": 5,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 130.148,
+              "after": 130.153
+            },
+            {
+              "date": "2026-08",
+              "kind": "revised",
+              "before": 130.505,
+              "after": 130.516
+            },
+            {
+              "date": "2026-09",
+              "kind": "revised",
+              "before": 130.929,
+              "after": 130.977
+            },
+            {
+              "date": "2026-10",
+              "kind": "revised",
+              "before": 131.312,
+              "after": 131.387
+            },
+            {
+              "date": "2026-11",
+              "kind": "added",
+              "before": null,
+              "after": 131.71
+            }
+          ]
+        },
+        {
+          "id": "T5YIFR",
+          "added": 4,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 4,
+          "examples": [
+            {
+              "date": "2026-12-21",
+              "kind": "added",
+              "before": null,
+              "after": 2.17
+            },
+            {
+              "date": "2026-12-22",
+              "kind": "added",
+              "before": null,
+              "after": 2.16
+            },
+            {
+              "date": "2026-12-23",
+              "kind": "added",
+              "before": null,
+              "after": 2.16
+            },
+            {
+              "date": "2026-12-24",
+              "kind": "added",
+              "before": null,
+              "after": 2.18
+            }
+          ]
+        },
+        {
+          "id": "DGS10",
+          "added": 3,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 3,
+          "examples": [
+            {
+              "date": "2026-12-18",
+              "kind": "added",
+              "before": null,
+              "after": 4.98
+            },
+            {
+              "date": "2026-12-21",
+              "kind": "added",
+              "before": null,
+              "after": 5.02
+            },
+            {
+              "date": "2026-12-22",
+              "kind": "added",
+              "before": null,
+              "after": 5.02
+            }
+          ]
+        },
+        {
+          "id": "DFII10",
+          "added": 3,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 3,
+          "examples": [
+            {
+              "date": "2026-12-18",
+              "kind": "added",
+              "before": null,
+              "after": 2.84
+            },
+            {
+              "date": "2026-12-21",
+              "kind": "added",
+              "before": null,
+              "after": 2.87
+            },
+            {
+              "date": "2026-12-22",
+              "kind": "added",
+              "before": null,
+              "after": 2.86
+            }
+          ]
+        },
+        {
+          "id": "DTWEXBGS",
+          "added": 5,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 5,
+          "examples": [
+            {
+              "date": "2026-12-14",
+              "kind": "added",
+              "before": null,
+              "after": 125.5745
+            },
+            {
+              "date": "2026-12-15",
+              "kind": "added",
+              "before": null,
+              "after": 125.573
+            },
+            {
+              "date": "2026-12-16",
+              "kind": "added",
+              "before": null,
+              "after": 126.1337
+            },
+            {
+              "date": "2026-12-17",
+              "kind": "added",
+              "before": null,
+              "after": 125.7824
+            },
+            {
+              "date": "2026-12-18",
+              "kind": "added",
+              "before": null,
+              "after": 125.8799
+            }
+          ]
+        },
+        {
+          "id": "WALCL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYPUGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFSGDA188S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYOINT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FYFR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": []
+        },
+        {
+          "id": "FP.CPI.TOTL.ZG",
+          "added": 0,
+          "filled": 10,
+          "revised": 449,
+          "withdrawn": 12,
+          "total": 471,
+          "examples": [
+            {
+              "date": "BRN/2010",
+              "kind": "revised",
+              "before": 0.3568691320176,
+              "after": 0.35686913201756
+            },
+            {
+              "date": "BRN/2011",
+              "kind": "revised",
+              "before": 0.1379115631697,
+              "after": 0.13791156316954
+            },
+            {
+              "date": "BRN/2012",
+              "kind": "revised",
+              "before": 0.111766261400206,
+              "after": 0.111766261400306
+            },
+            {
+              "date": "BRN/2013",
+              "kind": "revised",
+              "before": 0.389205053123631,
+              "after": 0.389205053123632
+            },
+            {
+              "date": "BRN/2015",
+              "kind": "revised",
+              "before": -0.415121925856354,
+              "after": -0.488347420743522
+            },
+            {
+              "date": "BRN/2016",
+              "kind": "revised",
+              "before": -0.739068722339894,
+              "after": -0.278693265753083
+            },
+            {
+              "date": "BRN/2017",
+              "kind": "revised",
+              "before": -0.171311525411159,
+              "after": -1.2605056462896
+            },
+            {
+              "date": "BRN/2018",
+              "kind": "revised",
+              "before": 0.150523489779373,
+              "after": 1.02505179290212
+            },
+            {
+              "date": "BRN/2019",
+              "kind": "revised",
+              "before": -0.371372135873153,
+              "after": -0.390522069165529
+            },
+            {
+              "date": "BRN/2020",
+              "kind": "revised",
+              "before": 1.94030623416938,
+              "after": 1.94031996607183
+            },
+            {
+              "date": "BRN/2021",
+              "kind": "revised",
+              "before": 1.73341388450595,
+              "after": 1.73341388450593
+            },
+            {
+              "date": "BRN/2022",
+              "kind": "revised",
+              "before": 3.68225030604214,
+              "after": 3.68225030604215
+            },
+            {
+              "date": "BRN/2023",
+              "kind": "revised",
+              "before": 0.357064311536945,
+              "after": 0.35706431153689
+            },
+            {
+              "date": "BRN/2024",
+              "kind": "revised",
+              "before": -0.388674165036514,
+              "after": -0.38867416503646
+            },
+            {
+              "date": "BRN/2025",
+              "kind": "revised",
+              "before": -0.302994414446814,
+              "after": -0.302994414446761
+            },
+            {
+              "date": "CAF/2022",
+              "kind": "revised",
+              "before": 5.58316735183246,
+              "after": 5.57941156698927
+            },
+            {
+              "date": "CAF/2023",
+              "kind": "revised",
+              "before": 2.97913852618936,
+              "after": 2.9867337386609
+            },
+            {
+              "date": "CAF/2024",
+              "kind": "revised",
+              "before": 1.47733600718743,
+              "after": 1.47357093559288
+            },
+            {
+              "date": "CAF/2025",
+              "kind": "revised",
+              "before": 1.00198012768088,
+              "after": 1.00454995557559
+            },
+            {
+              "date": "CHE/1960",
+              "kind": "revised",
+              "before": 1.43879470321087,
+              "after": 1.43880377253431
+            }
+          ]
+        },
+        {
+          "id": "GPR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GPRA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GSCPI",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_FOOD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_MEAT",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_DAIRY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_CEREALS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_OILS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "FAO_SUGAR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "OPHNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "ULCNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COMPNFB",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "PNFIC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 4137,
+              "after": 4131.168
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 4137,
+              "after": 4131.168
+            }
+          ]
+        },
+        {
+          "id": "A679RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 1775.916,
+              "after": 1779.695
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 1775.916,
+              "after": 1779.695
+            }
+          ]
+        },
+        {
+          "id": "B985RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 835.757,
+              "after": 839.294
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 835.757,
+              "after": 839.294
+            }
+          ]
+        },
+        {
+          "id": "B935RC1Q027SBEA",
+          "added": 0,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 513.146,
+              "after": 513.2
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 513.146,
+              "after": 513.2
+            }
+          ]
+        },
+        {
+          "id": "IPN22112CS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CUUR0000SEHF01",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "GDPC1",
+          "added": 0,
+          "filled": 0,
+          "revised": 1,
+          "withdrawn": 0,
+          "total": 1,
+          "examples": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 24665.201,
+              "after": 24663.36
+            }
+          ],
+          "changes": [
+            {
+              "date": "2026-07",
+              "kind": "revised",
+              "before": 24665.201,
+              "after": 24663.36
+            }
+          ]
+        },
+        {
+          "id": "CE16OV",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "IPG3344S",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "MHHNGSP",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_DATACENTER",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_NONRES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "CENSUS_ELECTRONIC",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "DPSACBM027SBOG",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_USD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_EUR",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CNY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_JPY",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_GBP",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_AUD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CAD",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_CHF",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_OTHER",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "COFER_IMPUTED",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_TOTAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_JAPAN",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_CHINA",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_UK",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "TIC_OFFICIAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_TOTAL",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_LOANS",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        },
+        {
+          "id": "BIS_USD_SECURITIES",
+          "added": 0,
+          "filled": 0,
+          "revised": 0,
+          "withdrawn": 0,
+          "total": 0,
+          "examples": [],
+          "changes": []
+        }
+      ]
+    },
     {
       "checkedAt": "2026-12-19T06:54:01.032Z",
       "checkStartedAt": "2026-12-19T06:54:01.032Z",
@@ -27032,781 +27996,7 @@
           "changes": []
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-18T09:02:49.710Z",
-      "checkStartedAt": "2026-11-18T09:02:49.710Z",
-      "checkCompletedAt": "2026-11-18T09:04:39.311Z",
-      "runUrl": "https://github.com/ccesm/world-inflation-lens/actions/runs/44272208037",
-      "changes": [
-        {
-          "id": "CPIAUCNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIUFDNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CPIENGNS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "MCOILWTICO",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FEDFUNDS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CUUR0000SAH1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "CEU0500000003",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "M2SL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "PCEPILFE",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "T5YIFR",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-17",
-              "kind": "added",
-              "before": null,
-              "after": 2.16
-            }
-          ]
-        },
-        {
-          "id": "DGS10",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-16",
-              "kind": "added",
-              "before": null,
-              "after": 5.12
-            }
-          ]
-        },
-        {
-          "id": "DFII10",
-          "added": 1,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 1,
-          "examples": [
-            {
-              "date": "2026-11-16",
-              "kind": "added",
-              "before": null,
-              "after": 2.92
-            }
-          ]
-        },
-        {
-          "id": "DTWEXBGS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "WALCL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYPUGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFSGDA188S",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYOINT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FYFR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "FP.CPI.TOTL.ZG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": []
-        },
-        {
-          "id": "GPR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GPRA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GSCPI",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_FOOD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_MEAT",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_DAIRY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_CEREALS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_OILS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "FAO_SUGAR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "OPHNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "ULCNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COMPNFB",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "PNFIC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "A679RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B985RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "B935RC1Q027SBEA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPN22112CS",
-          "added": 1,
-          "filled": 0,
-          "revised": 3,
-          "withdrawn": 0,
-          "total": 4,
-          "examples": [
-            {
-              "date": "2026-05",
-              "kind": "revised",
-              "before": 125.9011,
-              "after": 125.9125
-            },
-            {
-              "date": "2026-06",
-              "kind": "revised",
-              "before": 126.2405,
-              "after": 126.1807
-            },
-            {
-              "date": "2026-07",
-              "kind": "revised",
-              "before": 127.9855,
-              "after": 127.8147
-            },
-            {
-              "date": "2026-08",
-              "kind": "added",
-              "before": null,
-              "after": 127.3155
-            }
-          ],
-          "changes": [
-            {
-              "date": "2026-05",
-              "kind": "revised",
-              "before": 125.9011,
-              "after": 125.9125
-            },
-            {
-              "date": "2026-06",
-              "kind": "revised",
-              "before": 126.2405,
-              "after": 126.1807
-            },
-            {
-              "date": "2026-07",
-              "kind": "revised",
-              "before": 127.9855,
-              "after": 127.8147
-            },
-            {
-              "date": "2026-08",
-              "kind": "added",
-              "before": null,
-              "after": 127.3155
-            }
-          ]
-        },
-        {
-          "id": "CUUR0000SEHF01",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "GDPC1",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CE16OV",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "IPG3344S",
-          "added": 1,
-          "filled": 0,
-          "revised": 5,
-          "withdrawn": 0,
-          "total": 6,
-          "examples": [
-            {
-              "date": "2026-05",
-              "kind": "revised",
-              "before": 184.6946,
-              "after": 181.9231
-            },
-            {
-              "date": "2026-06",
-              "kind": "revised",
-              "before": 188.2611,
-              "after": 184.5467
-            },
-            {
-              "date": "2026-07",
-              "kind": "revised",
-              "before": 192.2137,
-              "after": 189.0641
-            },
-            {
-              "date": "2026-08",
-              "kind": "revised",
-              "before": 194.5212,
-              "after": 191.1936
-            },
-            {
-              "date": "2026-09",
-              "kind": "revised",
-              "before": 198.6335,
-              "after": 190.7773
-            },
-            {
-              "date": "2026-10",
-              "kind": "added",
-              "before": null,
-              "after": 195.0164
-            }
-          ],
-          "changes": [
-            {
-              "date": "2026-05",
-              "kind": "revised",
-              "before": 184.6946,
-              "after": 181.9231
-            },
-            {
-              "date": "2026-06",
-              "kind": "revised",
-              "before": 188.2611,
-              "after": 184.5467
-            },
-            {
-              "date": "2026-07",
-              "kind": "revised",
-              "before": 192.2137,
-              "after": 189.0641
-            },
-            {
-              "date": "2026-08",
-              "kind": "revised",
-              "before": 194.5212,
-              "after": 191.1936
-            },
-            {
-              "date": "2026-09",
-              "kind": "revised",
-              "before": 198.6335,
-              "after": 190.7773
-            },
-            {
-              "date": "2026-10",
-              "kind": "added",
-              "before": null,
-              "after": 195.0164
-            }
-          ]
-        },
-        {
-          "id": "MHHNGSP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_DATACENTER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_NONRES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "CENSUS_ELECTRONIC",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "DPSACBM027SBOG",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_USD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_EUR",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CNY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_JPY",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_GBP",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_AUD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CAD",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_CHF",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_OTHER",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "COFER_IMPUTED",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_JAPAN",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_CHINA",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_UK",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "TIC_OFFICIAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_TOTAL",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_LOANS",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        },
-        {
-          "id": "BIS_USD_SECURITIES",
-          "added": 0,
-          "filled": 0,
-          "revised": 0,
-          "withdrawn": 0,
-          "total": 0,
-          "examples": [],
-          "changes": []
-        }
-      ]
     }
   ],
-  "lastSuccessfulCheckCompletedAt": "2026-12-19T06:54:45.114Z"
+  "lastSuccessfulCheckCompletedAt": "2026-12-27T16:58:45.003Z"
 }
