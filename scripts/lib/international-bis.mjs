@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
@@ -7,6 +8,7 @@ import { downloadData } from './data-download.mjs'
 const headers = ['FREQ', 'CURR_DENOM', 'BORROWERS_CTY', 'BORROWERS_SECTOR', 'LENDERS_SECTOR', 'L_POS_TYPE', 'L_INSTR', 'UNIT_MEASURE', 'TITLE', 'UNIT_MULT', 'DECIMALS', 'COLLECTION', 'AVAILABILITY', 'TIME_PERIOD', 'OBS_VALUE', 'OBS_STATUS', 'OBS_PRE_BREAK', 'OBS_CONF']
 // BIS may supply earlier history. Validate the full CSV and publish from this quarter onward.
 const firstPublishedPeriod = '2000-Q1'
+export const bisBulkUrl = 'https://data.bis.org/static/bulk/WS_GLI_csv_flat.zip'
 const base = 'https://stats.bis.org/api/v2/data/dataflow/BIS/WS_GLI/1.0/'
 const sourceBase = 'https://data.bis.org/topics/GLI/BIS%2CWS_GLI%2C1.0/'
 const geography = 'Non-bank borrowers resident outside the United States; residence, not nationality; BIS coverage and estimation conventions apply.'
@@ -92,12 +94,20 @@ export function validateBisSnapshot(snapshot, { minimumObservations = 100 } = {}
   assert.equal(snapshot.metadata.sourceUpdatedAt, null)
   assert.equal(snapshot.metadata.sourceUpdatedTime.precision, 'unknown')
   assert.ok(Number.isFinite(Date.parse(snapshot.metadata.retrievedAt)))
-  for(const spec of bisSeries)assert.match(snapshot.metadata.rawSha256[spec.id],/^[a-f0-9]{64}$/)
+  const { downloadUrl, downloadUrls, rawSha256 } = snapshot.metadata
+  const bulk = downloadUrl === bisBulkUrl
+  assert.deepEqual(downloadUrls, bulk ? [bisBulkUrl] : bisSeries.map(spec => spec.downloadUrl))
+  assert.equal(downloadUrl, downloadUrls[0])
+  for (const spec of bisSeries) {
+    assert.match(rawSha256[spec.id], /^[a-f0-9]{64}$/)
+    if (bulk) assert.equal(rawSha256[spec.id], rawSha256[bisSeries[0].id])
+  }
   assert.equal(snapshot.metadata.id, 'bis'); assert.equal(snapshot.metadata.frequency, 'quarterly')
   assert.deepEqual(snapshot.series.map(series => series.id), bisSeries.map(series => series.id), 'BIS required component missing')
   const [total, loans, securities] = snapshot.series
   for (const series of snapshot.series) {
     const spec = bisSeries.find(item => item.id === series.id)
+    assert.equal(series.downloadUrl, bulk ? bisBulkUrl : spec.downloadUrl)
     for (const [key, value] of Object.entries({ sourceKey: spec.sourceKey, units: 'USD millions', unitMultiplier: 6, frequency: 'quarterly', currencyDenomination: 'USD', borrowerSector: 'Non-banks, total', denominator: 'none; credit level', geography })) assert.equal(series[key], value, `BIS ${series.id}: ${key} changed`)
     assert.ok(series.observations.length >= minimumObservations, 'BIS insufficient historical coverage')
     assert.equal(series.observations[0]?.sourcePeriod, firstPublishedPeriod, 'BIS start coverage changed')
@@ -146,31 +156,60 @@ export function reviewBisRevisions(previous, candidate) {
   return { changes, requiresReview: changes.some(change => change.requiresReview) }
 }
 
+async function readBounded(response, limit) {
+  const chunks = []
+  let size = 0
+  for await (const chunk of response.body ?? []) {
+    size += chunk.length
+    assert.ok(size < limit, 'BIS unexpected source size')
+    chunks.push(chunk)
+  }
+  return Buffer.concat(chunks)
+}
+
 async function readBisCsv(response) {
-  assert.ok(response.headers.get('content-type')?.includes('text/csv'), 'BIS response is not CSV')
-  const bytes = Buffer.from(await response.arrayBuffer())
-  assert.ok(bytes.length < 2_000_000, 'BIS unexpected source size')
-  return bytes
+  assert.match(response.headers.get('content-type') ?? '', /^text\/csv(?:;|$)/i, 'BIS response is not CSV')
+  return readBounded(response, 2_000_000)
 }
 
-// Waits 5, 10 and 20 seconds between attempts (or Retry-After, if longer) to ride out brief outages.
+// Validation failures must never be retried into a transient outage.
 export function downloadBis(url, options = {}) {
-  return downloadData(url, { read: readBisCsv, timeoutMs: 45000, attempts: 4, retryDelayMs: 5000, ...options })
+  return downloadData(url, { read: readBisCsv, timeoutMs: 45000, attempts: 4, retryDelayMs: 5000,
+    retryReadError: error => !(error instanceof assert.AssertionError), ...options })
 }
 
-export async function prepareBis({ input, checkedAt }) {
+async function loadBis(input, options) {
+  const results = await Promise.allSettled(bisSeries.map(async spec => {
+    const bytes = input ? await readFile(resolve(input, spec.file)) : await downloadBis(spec.downloadUrl, options)
+    return { bytes, series: parseBisCsv(bytes.toString('utf8'), spec.id) }
+  }))
+  const failures = results.filter(result => result.status === 'rejected')
+  for (const { reason } of failures) if (input || !reason.transient) throw reason
+  if (!failures.length) return results.map(result => result.value)
+
+  const log = options.log ?? console.warn
+  log(`[data:refresh] BIS API retries exhausted. Switching all three series to official bulk ZIP ${bisBulkUrl}`)
+  const bytes = await downloadData(bisBulkUrl, { ...options, read: response => readBounded(response, 2_000_000) })
+  const csv = JSON.parse(execFileSync(process.env.WIL_PYTHON || 'python3', [
+    resolve(import.meta.dirname, 'extract-bis.py'), JSON.stringify([headers, bisSeries.map(spec => spec.sourceKey)]),
+  ], { input: bytes, encoding: 'utf8', timeout: 60000, maxBuffer: 6_000_000 }))
+  return bisSeries.map((spec, i) => ({ bytes, series: { ...parseBisCsv(csv[i], spec.id), downloadUrl: bisBulkUrl } }))
+}
+
+export async function prepareBis({ input, checkedAt, downloadOptions = {} }) {
   assert.ok(typeof checkedAt === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(checkedAt) && Number.isFinite(Date.parse(checkedAt)), 'BIS retrieval timestamp required')
-  const raw = await Promise.all(bisSeries.map(spec => input ? readFile(resolve(input, spec.file)) : downloadBis(spec.downloadUrl)))
-  const series = raw.map((bytes, index) => parseBisCsv(bytes.toString('utf8'), bisSeries[index].id))
+  const raw = await loadBis(input, downloadOptions)
+  const series = raw.map(item => item.series)
+  const downloadUrls = [...new Set(series.map(item => item.downloadUrl))]
   return validateBisSnapshot({ metadata: {
     id: 'bis', provider: 'Bank for International Settlements', publisher: 'Bank for International Settlements', dataset: 'Global liquidity indicators (WS_GLI, version 1.0)',
-    sourceUrl: 'https://data.bis.org/topics/GLI', downloadUrl: bisSeries[0].downloadUrl, downloadUrls: bisSeries.map(spec => spec.downloadUrl),
+    sourceUrl: 'https://data.bis.org/topics/GLI', downloadUrl: downloadUrls[0], downloadUrls,
     methodologyUrl: 'https://www.bis.org/statistics/gli/gli_methodology.pdf', termsUrl: 'https://data.bis.org/help/legal', licenseUrl: 'https://data.bis.org/help/legal', license: 'BIS statistics terms: cite BIS; translations are unofficial; no BIS endorsement. See terms.',
     frequency: 'quarterly', maintenanceType: 'automated', sourceUpdatedAt: null,
-    sourceUpdatedTime: { value: null, precision: 'unknown', semantics: 'The selected SDMX CSV response contains no publisher update or release timestamp. HTTP response time and retrieval time are not a release date.' },
+    sourceUpdatedTime: { value: null, precision: 'unknown', semantics: 'The selected BIS CSV contains no publisher update or release timestamp. HTTP response time and retrieval time are not a release date.' },
     retrievedAt: checkedAt, observationStart: series[0].observations[0].date, observationEnd: series[0].observations.at(-1).date,
     firstPeriod: series[0].observations[0].sourcePeriod, latestPeriod: series[0].observations.at(-1).sourcePeriod,
-    rawSha256: Object.fromEntries(bisSeries.map((spec, index) => [spec.id, createHash('sha256').update(raw[index]).digest('hex')])),
+    rawSha256: Object.fromEntries(bisSeries.map((spec, index) => [spec.id, createHash('sha256').update(raw[index].bytes).digest('hex')])),
     releasePolicy: 'Quarterly observations with a substantial reporting lag; consult the BIS release calendar. A successful retrieval is not a new quarter or publisher update.',
     revisionPolicy: 'Historical values may change as input data or compilation methods change. Compare all retained quarters, record revisions, and require review for withdrawals or revisions over 5%.',
     vintagePolicy: 'Current revised history; no complete historical vintage API was verified. Versioned project snapshots preserve vintages only from first ingestion onward.',

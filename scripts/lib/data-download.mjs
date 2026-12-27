@@ -11,6 +11,7 @@ export async function downloadData(url, {
   fetchImpl = fetch,
   wait = sleep,
   log = console.log,
+  retryReadError = () => true,
 } = {}) {
   let failure
   for (let attempt = 1; attempt <= attempts; attempt++) {
@@ -33,14 +34,22 @@ export async function downloadData(url, {
         await response.body?.cancel()
         throw new Error(`HTTP ${response.status}`)
       }
-      const value = await read(response)
+      let value
+      try {
+        value = await read(response)
+      } catch (error) {
+        retryable = retryReadError(error)
+        throw error
+      }
       log(`[data:refresh] OK ${url}`)
       return value
     } catch (error) {
       failure = error
       log(`[data:refresh] Failed ${url} (attempt ${attempt}/${attempts}): ${error.name}: ${error.message}`)
       if (!retryable || attempt === attempts) {
-        throw new Error(`Data download failed: ${url} after ${attempt} attempt(s): ${error.name}: ${error.message}`, { cause: error })
+        const failure = new Error(`Data download failed: ${url} after ${attempt} attempt(s): ${error.name}: ${error.message}`, { cause: error })
+        failure.transient = retryable
+        throw failure
       }
     } finally {
       clearTimeout(timer)
