@@ -1,8 +1,12 @@
+import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import { gunzipSync } from 'node:zlib'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { createServer } from 'node:http'
 import { downloadData } from '../lib/data-download.mjs'
-import { bisSeries, downloadBis } from '../lib/international-bis.mjs'
+import { bisSeries, downloadBis, prepareBis, bisBulkUrl } from '../lib/international-bis.mjs'
 
 const url = 'https://api.worldbank.org/v2/country?format=json&per_page=400'
 const quiet = { log() {} }
@@ -148,4 +152,78 @@ test('BIS still fails closed on a lasting outage, a non-CSV page or an oversized
   await assert.rejects(attempt(() => new Response('Unavailable', { status: 503 })), /after 4 attempt\(s\).*HTTP 503/)
   await assert.rejects(attempt(() => new Response('<html>', { headers: { 'Content-Type': 'text/html' } })), /not CSV/)
   await assert.rejects(attempt(() => csv('x'.repeat(2_000_000))), /unexpected source size/)
+})
+
+const fixtures = bisSeries.map(spec => gunzipSync(readFileSync(
+  new URL(`../fixtures/international-dollar/${spec.file}.gz`, import.meta.url))).toString())
+function archive(mode = '') {
+  return execFileSync(process.env.WIL_PYTHON || 'python3', ['-c', `
+import csv, gzip, io, sys, zipfile
+mode = sys.argv[1]
+out = io.StringIO()
+writer = csv.writer(out)
+for i, path in enumerate(sys.argv[2:]):
+    with gzip.open(path, 'rt') as f:
+        rows = csv.DictReader(f)
+        cols = sorted(rows.fieldnames)
+        if i == 0:
+            writer.writerow(['STRUCTURE','STRUCTURE_ID','ACTION'] + [c+':Label' for c in cols])
+        for row in rows:
+            if mode == 'gap' and row['TIME_PERIOD'] == '2001-Q1':
+                continue
+            fields = [v if not v or c in ('TITLE','TIME_PERIOD','OBS_VALUE','OBS_PRE_BREAK') else v+': Code, label'
+                      for c in cols for v in [row[c]]]
+            writer.writerow(['dataflow','BIS:WS_GLI(1.0): GLI','I'] + fields)
+data = out.getvalue()
+if mode == 'structure': data = data.replace('WS_GLI','WS_OTHER')
+if mode == 'large': data = 'x'*20000001
+with zipfile.ZipFile(sys.stdout.buffer, 'w', zipfile.ZIP_DEFLATED) as z:
+    z.writestr('WS_GLI_csv_flat.csv', data)
+    if mode == 'extra': z.writestr('unexpected', '')
+`, mode, ...bisSeries.map(s => 'scripts/fixtures/international-dollar/' + s.file + '.gz')])
+}
+
+const unavailable = () => new Response('', { status: 503 })
+function snapshot(api, bulk = () => assert.fail('unexpected bulk request')) {
+  return prepareBis({ checkedAt: '2026-12-27T12:00:00Z', downloadOptions: {
+    ...quiet, wait: async () => {}, fetchImpl: async url => url === bisBulkUrl ? bulk() :
+      api(bisSeries.findIndex(s => s.downloadUrl === url)),
+  } })
+}
+
+test('BIS switches the entire snapshot after one or three API outages', async () => {
+  const primary = await snapshot(i => csv(fixtures[i]))
+  const zip = archive()
+  for (const count of [1, 3]) {
+    let requests = 0
+    const result = await snapshot(i => {
+      if (i >= count) return csv(fixtures[i].replace(',A,,F', ',E,,F'))
+      requests++
+      return unavailable()
+    }, () => new Response(zip))
+    assert.equal(requests, count * 4)
+    assert.deepEqual(result.series, primary.series.map(s => ({ ...s, downloadUrl: bisBulkUrl })))
+    assert.deepEqual(result.metadata.downloadUrls, [bisBulkUrl])
+    assert.equal(result.metadata.sourceUpdatedAt, null)
+    for (const s of result.series) assert.equal(result.metadata.rawSha256[s.id], createHash('sha256').update(zip).digest('hex'))
+  }
+})
+
+test('BIS permanent API errors take precedence over simultaneous outages', async () => {
+  for (const [response, pattern] of [
+    [new Response('', { status: 404 }), /HTTP 404/],
+    [new Response('<html>'), /not CSV/],
+    [csv(fixtures[0].replace('Q,USD', 'Q,EUR')), /identity/],
+    [csv('unexpected'), /schema/],
+  ]) await assert.rejects(snapshot(i => i ? unavailable() : response), pattern)
+})
+
+test('BIS rejects a failed or invalid bulk fallback', async () => {
+  await assert.rejects(snapshot(unavailable, unavailable), /HTTP 503/)
+  await assert.rejects(snapshot(unavailable, () => new Response(Buffer.alloc(2_000_000))), /unexpected source size/)
+  await assert.rejects(snapshot(unavailable, () => new Response('corrupt')), /BadZipFile/)
+  for (const [mode, pattern] of [['extra', /ZIP members/], ['large', /Oversized/], ['gap', /missing quarter/], ['structure', /STRUCTURE_ID/]]) {
+    const bytes = archive(mode)
+    await assert.rejects(snapshot(unavailable, () => new Response(bytes)), pattern)
+  }
 })

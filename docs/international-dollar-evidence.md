@@ -80,6 +80,10 @@ Publisher: Bank for International Settlements. Product: **Global liquidity indic
 | BIS_USD_LOANS | Q.USD.3P.N.B.I.G.USD | USD bank loans |
 | BIS_USD_SECURITIES | Q.USD.3P.N.A.I.D.USD | USD international debt securities |
 
+The primary SDMX API gets four attempts for network failures, timeouts and HTTP 408, 429 or 5xx. If any series exhausts those attempts, all three come from the [official WS_GLI archive](https://data.bis.org/static/bulk/WS_GLI_csv_flat.zip). A permanent API error or invalid CSV blocks that switch even during a simultaneous outage.
+
+The download must be under 2 MB with exactly one member, `WS_GLI_csv_flat.csv`, at most 20 MB uncompressed. The importer checks `BIS:WS_GLI(1.0)`, selects the eight dimensions above, removes code labels and restores API column order. The same parser, component checks and revision review apply, including flags and pre-break values. The snapshot records the retrieval time and actual download links. For bulk retrieval each series references the same raw ZIP SHA-256 and URL. HTTP Last-Modified supplies neither an observation date nor a release date. Publisher update time remains unknown.
+
 The borrower sector is non-banks, including non-bank financial institutions. Geography is **borrowers resident outside the United States**, not borrower nationality. USD is currency denomination, not a conversion that makes all borrowing dollar borrowing. These quarterly, non-seasonally-adjusted outstanding stocks use `UNIT_MEASURE=USD` and `UNIT_MULT=6`: **USD millions**. They are not domestic M2, an all-dollar-assets total, or a complete measure of Eurodollars.
 
 Coverage: **2000Q1–2026Q1**, 105 quarters. Latest total is **14,747,653.746 million USD**; loans **6,683,005.559**, securities **8,064,648.187**. The components reconcile to total with a 0.002-million tolerance for published rounding. Raw source flags and any pre-break observations are retained. Bank estimates address reporting gaps; securities apply BIS coverage conventions, including the specified Cayman Islands exclusion for US-based issuers. See [BIS methodology](https://www.bis.org/statistics/gli/gli_methodology.pdf).
