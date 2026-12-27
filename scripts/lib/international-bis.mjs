@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
+import { downloadData } from './data-download.mjs'
 
 const headers = ['FREQ', 'CURR_DENOM', 'BORROWERS_CTY', 'BORROWERS_SECTOR', 'LENDERS_SECTOR', 'L_POS_TYPE', 'L_INSTR', 'UNIT_MEASURE', 'TITLE', 'UNIT_MULT', 'DECIMALS', 'COLLECTION', 'AVAILABILITY', 'TIME_PERIOD', 'OBS_VALUE', 'OBS_STATUS', 'OBS_PRE_BREAK', 'OBS_CONF']
 // BIS may supply earlier history. Validate the full CSV and publish from this quarter onward.
@@ -145,19 +146,21 @@ export function reviewBisRevisions(previous, candidate) {
   return { changes, requiresReview: changes.some(change => change.requiresReview) }
 }
 
+async function readBisCsv(response) {
+  assert.ok(response.headers.get('content-type')?.includes('text/csv'), 'BIS response is not CSV')
+  const bytes = Buffer.from(await response.arrayBuffer())
+  assert.ok(bytes.length < 2_000_000, 'BIS unexpected source size')
+  return bytes
+}
+
+// Waits 5, 10 and 20 seconds between attempts (or Retry-After, if longer) to ride out brief outages.
+export function downloadBis(url, options = {}) {
+  return downloadData(url, { read: readBisCsv, timeoutMs: 45000, attempts: 4, retryDelayMs: 5000, ...options })
+}
+
 export async function prepareBis({ input, checkedAt }) {
   assert.ok(typeof checkedAt === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(checkedAt) && Number.isFinite(Date.parse(checkedAt)), 'BIS retrieval timestamp required')
-  const raw = await Promise.all(bisSeries.map(async spec => {
-    if (input) return readFile(resolve(input, spec.file))
-    let failure
-    for (let attempt = 0; attempt < 3; attempt++) try {
-      const response = await fetch(spec.downloadUrl, { signal: AbortSignal.timeout(45000) })
-      assert.ok(response.ok, `BIS HTTP ${response.status}`)
-      assert.ok(response.headers.get('content-type')?.includes('text/csv'), 'BIS response is not CSV')
-      const bytes = Buffer.from(await response.arrayBuffer()); assert.ok(bytes.length < 2_000_000, 'BIS unexpected source size'); return bytes
-    } catch (error) { failure = error }
-    throw failure
-  }))
+  const raw = await Promise.all(bisSeries.map(spec => input ? readFile(resolve(input, spec.file)) : downloadBis(spec.downloadUrl)))
   const series = raw.map((bytes, index) => parseBisCsv(bytes.toString('utf8'), bisSeries[index].id))
   return validateBisSnapshot({ metadata: {
     id: 'bis', provider: 'Bank for International Settlements', publisher: 'Bank for International Settlements', dataset: 'Global liquidity indicators (WS_GLI, version 1.0)',

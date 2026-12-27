@@ -3,6 +3,7 @@ import { setTimeout as sleep } from 'node:timers/promises'
 // Keep the deadline active through body consumption, not just response headers.
 export async function downloadData(url, {
   json = false,
+  read = response => json ? response.json() : response.text(),
   headers = {},
   timeoutMs = new URL(url).hostname === 'api.worldbank.org' ? 60000 : 30000,
   attempts = 3,
@@ -32,7 +33,7 @@ export async function downloadData(url, {
         await response.body?.cancel()
         throw new Error(`HTTP ${response.status}`)
       }
-      const value = json ? await response.json() : await response.text()
+      const value = await read(response)
       log(`[data:refresh] OK ${url}`)
       return value
     } catch (error) {

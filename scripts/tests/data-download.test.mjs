@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { createServer } from 'node:http'
 import { downloadData } from '../lib/data-download.mjs'
+import { bisSeries, downloadBis } from '../lib/international-bis.mjs'
 
 const url = 'https://api.worldbank.org/v2/country?format=json&per_page=400'
 const quiet = { log() {} }
@@ -124,4 +125,27 @@ test('a slow response succeeds on retry with the longer deadline', async () => {
     server.closeAllConnections()
     await new Promise(resolve => server.close(resolve))
   }
+})
+
+const bisUrl = bisSeries[0].downloadUrl
+const csv = body => new Response(body, { headers: { 'Content-Type': 'text/csv; charset=utf-8' } })
+
+test('BIS waits between 503 responses, then returns the exact CSV bytes', async () => {
+  const delays = []
+  let calls = 0
+  const bytes = await downloadBis(bisUrl, {
+    ...quiet,
+    wait: async ms => { delays.push(ms) },
+    fetchImpl: async () => ++calls < 4 ? new Response('Unavailable', { status: 503 }) : csv('FREQ\r\nQ\r\n'),
+  })
+  assert.ok(Buffer.isBuffer(bytes))
+  assert.equal(bytes.toString('utf8'), 'FREQ\r\nQ\r\n')
+  assert.deepEqual(delays, [5000, 10000, 20000])
+})
+
+test('BIS still fails closed on a lasting outage, a non-CSV page or an oversized file', async () => {
+  const attempt = respond => downloadBis(bisUrl, { ...quiet, wait: async () => {}, fetchImpl: async () => respond() })
+  await assert.rejects(attempt(() => new Response('Unavailable', { status: 503 })), /after 4 attempt\(s\).*HTTP 503/)
+  await assert.rejects(attempt(() => new Response('<html>', { headers: { 'Content-Type': 'text/html' } })), /not CSV/)
+  await assert.rejects(attempt(() => csv('x'.repeat(2_000_000))), /unexpected source size/)
 })
