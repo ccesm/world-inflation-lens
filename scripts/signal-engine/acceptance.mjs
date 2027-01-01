@@ -6,6 +6,24 @@ import { receipt as engineReceipt } from '../../research/signal-engine/engine/ac
 import { contentHash, instant, sha256 } from '../../research/signal-engine/engine/core.mjs'
 import { ROOT, ENGINE_REFERENCE, COMMIT, git, dataIdentity, economicCommit, gateCodeIdentity, now } from './identity.mjs'
 
+// Fed G.17 rebased these two series in #26. Select the contract by Git
+// ancestry, never by the incoming label. Preserve the frozen offline spec.
+function productionEnvironment(repo, inputCommit) {
+  const env = specEnvironment(repo)
+  const rebase = '21351b1f3100e1fe612bab57a0b17b62fc8c9145'
+  try {
+    execFileSync('git', ['merge-base', '--is-ancestor', rebase, inputCommit], { cwd: repo })
+  } catch (error) {
+    if (error.status === 1) return env
+    throw error
+  }
+  for (const id of ['IPN22112CS', 'IPG3344S']) {
+    if (env.contracts[id]?.units !== 'Index 2017=100') throw Error('UNEXPECTED_G17_CONTRACT')
+    env.contracts[id].units = 'Index 2022=100'
+  }
+  return env
+}
+
 export function runEconomicGates(repo) {
   for (const script of ['build', 'verify']) {
     execFileSync('npm', ['run', script], { cwd: repo, stdio: 'inherit', timeout: 240_000 })
@@ -27,7 +45,7 @@ export function captureAcceptedInput({ repo = ROOT, targetCommit, codeCommit, cl
   if (contentHash(results) !== contentHash([{ name: 'npm run build', result: 'PASS' }, { name: 'npm run verify', result: 'PASS' }])) throw Error('ECONOMIC_GATES_NOT_PASSED')
   verifyWorkingBytes()
   if (gateCodeIdentity(repo) !== validatorCodeHash) throw Error('VALIDATOR_CODE_CHANGED_DURING_GATES')
-  const env = specEnvironment(repo)
+  const env = productionEnvironment(repo, inputCommit)
   // Keep the frozen loader's generic and international validation as well.
   const manifest = captureManifest(repo, inputCommit, env.contracts)
   const completedAt = instant(clock())
@@ -69,7 +87,7 @@ export function validateAcceptedInput(accepted, { repo = ROOT } = {}) {
     if (!file || d.snapshotSha256 !== file.sha256 || d.inputCommit !== r.inputCommit || d.id !== `snapshot:${d.snapshotPath}:${file.sha256}` || d.inputVintageId !== `${r.inputCommit}:${d.snapshotPath}`) throw Error('PRODUCTION_DATASET_IDENTITY_MISMATCH')
     if (d.firstSeenAt !== r.firstSeenAt || d.snapshotAcceptedAt !== r.acceptedAt || d.acceptanceRecord?.validationCompletedAt !== r.validationCompletedAt || d.acceptanceRecord?.recordedAt !== r.recordedAt || d.acceptanceEvidenceRef !== `PRODUCTION_ECONOMIC_ACCEPTANCE:${accepted.receiptHash}`) throw Error('PRODUCTION_DATASET_ACCEPTANCE_MISMATCH')
   }
-  const env = specEnvironment(repo)
+  const env = productionEnvironment(repo, r.inputCommit)
   const archive = loadArchive(repo, manifest, env)
   env.inputCommit = manifest.inputCommit
   return { archive, env }

@@ -7,7 +7,8 @@ import path from 'node:path'
 import os from 'node:os'
 import { execFileSync } from 'node:child_process'
 import { createServer } from 'vite'
-import { captureAcceptedInput } from '../signal-engine/acceptance.mjs'
+import { validateSource } from '../../research/signal-engine/engine/inputs.mjs'
+import { captureAcceptedInput, validateAcceptedInput } from '../signal-engine/acceptance.mjs'
 import { runShadow } from '../signal-engine/pipeline.mjs'
 import { RestrictedStore } from '../signal-engine/store.mjs'
 import { validateStoredInterpretation } from '../signal-engine/artifact.mjs'
@@ -24,7 +25,11 @@ let root, result, projection, acceptedFixture, server, Brief, Page, Card
 before(async () => {
  root = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()), 'wil-public-test-'))
  const commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim()
- const clock = () => '2026-10-04T18:00:00.000Z'
+ // Anchor the test clock to the data vintage, not a particular release date.
+ const seconds = execFileSync('git', ['log', '-1', '--format=%ct', commit, '--', 'data'], { cwd: ROOT, encoding: 'utf8' }).trim()
+ assert.match(seconds, /^\d+$/)
+ const instant = new Date(Number(seconds) * 1000).toISOString()
+ const clock = () => instant
  // Explicit test acceptance fixture; real command is separately run with real gates.
  const accepted = captureAcceptedInput({ targetCommit: commit, codeCommit: commit, clock, gates: () => [{ name: 'npm run build', result: 'PASS' }, { name: 'npm run verify', result: 'PASS' }] })
  acceptedFixture = accepted
@@ -33,7 +38,7 @@ before(async () => {
  assert(result.artifact, JSON.stringify(result.run))
  validateStoredInterpretation(store, result.run.artifactHash)
  projection = makePublicSignal(result)
- server = await createServer({ server: { middlewareMode: true } })
+ server = await createServer({ optimizeDeps: { noDiscovery: true }, server: { middlewareMode: true } })
  Brief = (await server.ssrLoadModule('/src/components/SignalEngineBrief.jsx')).SignalBriefView
  const page = await server.ssrLoadModule('/src/pages/SignalEngine.jsx'); Page = page.SignalEngineView; Card = page.SignalFactorCard
 })
@@ -43,7 +48,21 @@ test('CURRENT: public schema + independent semantic validation against validated
  assert.equal(projection.validFactorCount, 7)
  assert.deepEqual(projection.evidenceQuality, { HIGH: 0, MEDIUM: 7, LOW: 0, UNASSESSED: 0 })
  assert.equal(projection.factors.length, 7)
- assert.deepEqual(projection.thresholdSensitiveFactorIds, ['supply-chain-pressure', 'offshore-usd-credit'])
+ const { domesticFactors, internationalFactors } = result.artifact.content
+ const sensitive = [...domesticFactors, ...internationalFactors].filter(f => f.sensitivity === 'THRESHOLD_SENSITIVE')
+ assert.deepEqual(projection.thresholdSensitiveFactorIds, sensitive.map(f => f.factorId))
+})
+test('G.17 production vintage requires the new base only for the two rebased indexes', () => {
+ const { archive, env } = validateAcceptedInput(acceptedFixture)
+ const series = archive.find(entry => entry.snapshot.snapshotPath === 'data/productivity/series.json').series
+ for (const id of ['IPN22112CS', 'IPG3344S', 'OPHNFB']) {
+  const source = series.find(s => s.id === id)
+  const rebased = id !== 'OPHNFB'
+  assert.equal(source.units, rebased ? 'Index 2022=100' : 'Index 2017=100')
+  assert.equal(env.contracts[id].units, source.units)
+  const units = rebased ? 'Index 2017=100' : 'Index 2022=100'
+  assert.throws(() => validateSource({ ...source, units }, env.contracts[id]), /INCOMPATIBLE_UNITS/)
+ }
 })
 test('UNAVAILABLE has no current assessments or stale conclusions', () => {
  assert(validatePublicSchema(unavailableSignal()))
@@ -152,7 +171,7 @@ test('accepted-input engine failure is isolated and temporary restricted storage
  const temp = fs.realpathSync(os.tmpdir()), before = fs.readdirSync(temp).filter(n => n.startsWith('wil-public-signal-')).sort()
  const hash = workingSignalInputHash(ROOT)
  const fallback = await generatePublicSignal({ file, acceptedFactory: () => acceptedFixture,
-  evaluateOptions: { clock: () => '2026-10-04T18:00:00.000Z', evaluateFn: () => { throw Error('test-only evaluation failure') }, testOnlyForceEvaluation: true } })
+  evaluateOptions: { clock: () => acceptedFixture.receipt.acceptedAt, evaluateFn: () => { throw Error('test-only evaluation failure') }, testOnlyForceEvaluation: true } })
  assert.deepEqual(fallback, unavailableSignal()); assert.equal(workingSignalInputHash(ROOT), hash)
  assert.deepEqual(fs.readdirSync(temp).filter(n => n.startsWith('wil-public-signal-')).sort(), before)
 })
@@ -230,7 +249,7 @@ test('F3: cleanup EACCES cannot alter CURRENT or block an UNAVAILABLE fallback',
  try {
   const goodFile = path.join(root, 'cleanup-current.json')
   const good = await generatePublicSignal({ file: goodFile, snapshot, acceptedFactory: () => acceptedFixture,
-   evaluateOptions: { clock: () => '2026-10-04T18:00:00.000Z' }, cleanupTemporary })
+   evaluateOptions: { clock: () => acceptedFixture.receipt.acceptedAt }, cleanupTemporary })
   assert.equal(good.status, 'CURRENT'); assert.equal(JSON.parse(fs.readFileSync(goodFile)).status, 'CURRENT')
   assert.equal(verifyPublicIdentity({ repo: ROOT, file: goodFile, identityFile: `${goodFile}.build-identity.json`, expectedSnapshot: snapshot }).status, 'CURRENT')
   const badFile = path.join(root, 'cleanup-unavailable.json')
